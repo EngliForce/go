@@ -1,6 +1,6 @@
 [
   {
-    "code": "ENK1",
+    "code": "86DQTD",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -77,7 +77,7 @@
     "instruction": "Watch the video twice. Answer the questions."
   },
   {
-    "code": "ENK2",
+    "code": "F8VRLQ",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -154,7 +154,171 @@
     "instruction": "Watch the video twice. Answer the questions."
   },
   {
-    "code": "ENL1",
+    "code": "U4Z79Q",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Watching",
+    "title": "The History of England",
+    "level": "A2",
+    "minutes": 15,
+    "questions": [
+      {
+        "prompt": "How did the first people in England find food?",
+        "options": [
+          "They bought food in towns.",
+          "They hunted animals and picked fruit.",
+          "They brought food from other countries."
+        ],
+        "answer": "They hunted animals and picked fruit."
+      },
+      {
+        "prompt": "What is Stonehenge?",
+        "options": [
+          "An old castle.",
+          "A Roman town.",
+          "A large stone circle."
+        ],
+        "answer": "A large stone circle."
+      },
+      {
+        "type": "tf",
+        "prompt": "We know exactly why Stonehenge was built.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": "False"
+      },
+      {
+        "type": "multi",
+        "prompt": "Which two things did the Romans build?",
+        "options": [
+          "Roads",
+          "Factories",
+          "Baths",
+          "Airports"
+        ],
+        "answer": [
+          "Roads",
+          "Baths"
+        ]
+      },
+      {
+        "prompt": "Why did the Romans build Hadrian’s Wall?",
+        "options": [
+          "To protect the land.",
+          "To help people travel.",
+          "To make a new town."
+        ],
+        "answer": "To protect the land."
+      },
+      {
+        "type": "open",
+        "prompt": "How did the Vikings travel to England? Write one or two words.",
+        "accepted": [
+          "by sea",
+          "sea",
+          "by boat",
+          "by ship",
+          "boat",
+          "ship",
+          "by water"
+        ]
+      },
+      {
+        "prompt": "What happened in 1066?",
+        "options": [
+          "The Romans left England.",
+          "London was destroyed by fire.",
+          "William the Conqueror became king."
+        ],
+        "answer": "William the Conqueror became king."
+      },
+      {
+        "prompt": "Why were castles important to kings?",
+        "options": [
+          "They helped kings control the land.",
+          "They were places to make machines.",
+          "They helped people travel by sea."
+        ],
+        "answer": "They helped kings control the land."
+      },
+      {
+        "prompt": "What did Henry VIII want to change in England?",
+        "options": [
+          "The money.",
+          "The church.",
+          "The language."
+        ],
+        "answer": "The church."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the events of the Great Fire of London in the correct order.",
+        "options": [
+          "People rebuilt the city.",
+          "A fire started.",
+          "Many houses burned down."
+        ],
+        "answer": [
+          "A fire started.",
+          "Many houses burned down.",
+          "People rebuilt the city."
+        ]
+      },
+      {
+        "type": "open",
+        "prompt": "Where did many people work during the Industrial Revolution? Write one word.",
+        "accepted": [
+          "factories",
+          "factory",
+          "in factories",
+          "in a factory"
+        ]
+      },
+      {
+        "type": "tf",
+        "prompt": "Life was easy for factory workers because England was rich.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": "False"
+      },
+      {
+        "prompt": "How did life become better for workers and their families?",
+        "options": [
+          "People stopped using machines.",
+          "All factories closed.",
+          "New laws helped them."
+        ],
+        "answer": "New laws helped them."
+      },
+      {
+        "prompt": "How did families react during the wars in the 1900s?",
+        "options": [
+          "They helped each other.",
+          "They moved into castles.",
+          "They built new factories."
+        ],
+        "answer": "They helped each other."
+      },
+      {
+        "prompt": "Which sentence best describes the main message of the video?",
+        "options": [
+          "England became important because of its castles.",
+          "England has changed over time and is still changing today.",
+          "England was a better country in the past."
+        ],
+        "answer": "England has changed over time and is still changing today."
+      }
+    ],
+    "instruction": "Read the questions before the video starts. Watch the video twice and answer the questions."
+  },
+  {
+    "code": "YWF9HX",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -277,7 +441,7 @@
     "revision": 2
   },
   {
-    "code": "ENL2",
+    "code": "HVZVT5",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -400,7 +564,7 @@
     "revision": 2
   },
   {
-    "code": "ENR1",
+    "code": "LTTRYM",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -408,59 +572,105 @@
     "skill": "Reading",
     "title": "A day out in London",
     "level": "A1",
-    "minutes": 10,
+    "minutes": 15,
     "questions": [
       {
-        "prompt": "Who writes the message?",
+        "prompt": "Who is writing the message?",
+        "answer": "Jamie",
         "options": [
           "Jamie",
-          "Mum",
+          "Tom",
           "Alex"
-        ],
-        "answer": "Jamie"
+        ]
       },
       {
-        "prompt": "Why does the brother wait?",
+        "prompt": "Why is the hotel convenient?",
+        "answer": "It is near a train station.",
+        "options": [
+          "It is inside a museum.",
+          "It is near a train station.",
+          "It has a large cinema."
+        ]
+      },
+      {
+        "prompt": "What did Mum ask the children to do?",
+        "answer": "Choose two places to visit.",
+        "options": [
+          "Buy a new map.",
+          "Make breakfast.",
+          "Choose two places to visit."
+        ]
+      },
+      {
+        "prompt": "Why did Tom stay near the river?",
+        "answer": "He does not like heights.",
         "options": [
           "He does not like heights.",
-          "He is hungry.",
-          "He wants to sleep."
-        ],
-        "answer": "He does not like heights."
+          "He was hungry.",
+          "He lost his ticket."
+        ]
       },
       {
-        "prompt": "What do they eat at twelve?",
+        "prompt": "How did Jamie feel during the ride?",
+        "answer": "Afraid at first, then happier.",
         "options": [
-          "Fish",
-          "Sandwiches",
-          "Pizza"
-        ],
-        "answer": "Sandwiches"
+          "Bored the whole time.",
+          "Afraid at first, then happier.",
+          "Angry with his aunt."
+        ]
       },
       {
-        "prompt": "What is the weather like near the river?",
+        "prompt": "Why did Tom move to another seat?",
+        "answer": "A bird came close.",
         "options": [
-          "Snowy",
-          "Sunny and windy",
-          "Hot and still"
-        ],
-        "answer": "Sunny and windy"
+          "The seat was wet.",
+          "His sandwich fell.",
+          "A bird came close."
+        ]
       },
       {
-        "prompt": "What is the plan for tomorrow?",
+        "prompt": "What was the weather like by the river?",
+        "answer": "Sunny and windy.",
         "options": [
-          "Go on the London Eye",
-          "Watch a film",
-          "Visit a museum"
-        ],
-        "answer": "Visit a museum"
+          "Sunny and windy.",
+          "Hot and still.",
+          "Cold and snowy."
+        ]
+      },
+      {
+        "prompt": "Why did Tom choose a small bus?",
+        "answer": "He had only five pounds.",
+        "options": [
+          "He wanted to give it away.",
+          "He had only five pounds.",
+          "The larger buses were red."
+        ]
+      },
+      {
+        "prompt": "Why did Jamie not buy anything?",
+        "answer": "Jamie is saving money for tomorrow.",
+        "options": [
+          "Jamie lost the money.",
+          "The shop was closed.",
+          "Jamie is saving money for tomorrow."
+        ]
+      },
+      {
+        "prompt": "What do the family plan to do tomorrow?",
+        "answer": "Visit a museum.",
+        "options": [
+          "Visit a museum.",
+          "Go on the London Eye.",
+          "Take the train home."
+        ]
       }
     ],
-    "instruction": "Read the text. Answer the questions.",
-    "text": "Hi Alex,\nI am in London with my mum and my brother. Our hotel is near a train station. In the morning we visit the London Eye. My brother does not like heights, so he waits with Mum. I go up with my aunt. The view is great!\nAt twelve we eat sandwiches in a park. After lunch we walk along the river to Tower Bridge. It is sunny, but the wind is cold. In the evening we want to see a film. Tomorrow we are going to a museum.\nSee you soon,\nJamie"
+    "instruction": "Read the whole text. Then answer the questions. You can look back at the text.",
+    "text": "Hi Alex,\n\nI am in London with my mum, my brother Tom and my aunt. We arrived yesterday evening by train. Our hotel is near a train station, but our room is very quiet. I can see a small park from the window. This morning we had breakfast at eight. I wanted eggs, but Tom wanted toast with jam. Mum gave us a map and asked us to choose two places to visit.\n\nOur first stop was the London Eye. We walked to the river and waited for our turn. Tom does not like heights, so he stayed near the river with Mum. I went up with my aunt. At first I was a little afraid, but soon I could see the city below me. The cars looked very small. I took three photos for you. My aunt showed me a bridge and a large building with a clock. She told me the name of the building, but I cannot remember it now!\n\nAt twelve we ate sandwiches in a park. A bird came very close to Tom, so he moved to another seat. After lunch we walked along the river to Tower Bridge. It was sunny, but the wind was cold. I was happy that I had my coat. We stopped at a little shop because Tom wanted to buy a red toy bus. He had only five pounds, so he chose a small one. I did not buy anything. I am saving my money for tomorrow.\n\nIn the evening we want to see a film. There is a cinema near the hotel. Mum says we can go if we are not too tired. Tomorrow we are going to a museum. I want to see old objects from other countries. Tom wants to see animals. We will choose a place together after breakfast. On Sunday we will take the train home. I like London, but I also miss my own room and my dog.\n\nWhat did you do this weekend? Write back soon!\nJamie",
+    "revision": 2
   },
   {
-    "code": "ENR2",
+    "code": "N4AU39",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -468,59 +678,105 @@
     "skill": "Reading",
     "title": "The fire in London",
     "level": "A2",
-    "minutes": 10,
+    "minutes": 20,
     "questions": [
       {
+        "prompt": "What were many London houses made of in 1666?",
+        "answer": "Wood.",
+        "options": [
+          "Wood.",
+          "Metal.",
+          "Glass."
+        ]
+      },
+      {
         "prompt": "Where did the fire begin?",
+        "answer": "In a bakery.",
         "options": [
-          "In a church",
-          "In a bakery",
-          "On a boat"
-        ],
-        "answer": "In a bakery"
+          "On a boat.",
+          "In a bakery.",
+          "In a school."
+        ]
       },
       {
-        "prompt": "Why did it spread easily?",
+        "prompt": "Why did the fire spread quickly?",
+        "answer": "The wind was strong and houses stood close together.",
         "options": [
-          "Heavy rain",
-          "Wide roads",
-          "Wooden houses and strong wind"
-        ],
-        "answer": "Wooden houses and strong wind"
+          "The river was dry.",
+          "The streets were very wide.",
+          "The wind was strong and houses stood close together."
+        ]
       },
       {
-        "prompt": "How did some people escape?",
+        "prompt": "What did some people try to save?",
+        "answer": "Clothes, money and important things.",
         "options": [
-          "By plane",
-          "By train",
-          "By boat"
-        ],
-        "answer": "By boat"
+          "Clothes, money and important things.",
+          "New fire engines.",
+          "Bricks for new houses."
+        ]
       },
       {
-        "prompt": "What changed after the fire?",
+        "prompt": "Why is the reader asked to imagine being a young person?",
+        "answer": "To understand what leaving home might feel like.",
         "options": [
-          "People stopped building houses.",
-          "More buildings used brick and stone.",
-          "All streets became rivers."
-        ],
-        "answer": "More buildings used brick and stone."
+          "To learn how to bake bread.",
+          "To understand what leaving home might feel like.",
+          "To find a real map of London."
+        ]
       },
       {
-        "prompt": "Why is there a monument today?",
+        "prompt": "Why did some people go to the River Thames?",
+        "answer": "They could leave the streets by boat.",
         "options": [
-          "To cross the river",
-          "To sell bread",
-          "To remember the fire"
-        ],
-        "answer": "To remember the fire"
+          "They were looking for a new bakery.",
+          "They wanted to go swimming.",
+          "They could leave the streets by boat."
+        ]
+      },
+      {
+        "prompt": "How long did the fire last?",
+        "answer": "Several days.",
+        "options": [
+          "Several days.",
+          "One hour.",
+          "Several months."
+        ]
+      },
+      {
+        "prompt": "Which important building was destroyed?",
+        "answer": "The old St Paul’s Cathedral.",
+        "options": [
+          "Tower Bridge.",
+          "The old St Paul’s Cathedral.",
+          "The London Eye."
+        ]
+      },
+      {
+        "prompt": "Why were brick and stone useful for new buildings?",
+        "answer": "They do not burn as easily as wood.",
+        "options": [
+          "They make streets narrower.",
+          "They are easier to carry on boats.",
+          "They do not burn as easily as wood."
+        ]
+      },
+      {
+        "prompt": "What is the main idea of the text?",
+        "answer": "A terrible fire changed London, and people rebuilt it.",
+        "options": [
+          "A terrible fire changed London, and people rebuilt it.",
+          "The River Thames started the fire.",
+          "London was always a modern city."
+        ]
       }
     ],
-    "instruction": "Read the text. Answer the questions.",
-    "text": "In September 1666, a fire started in a bakery in Pudding Lane in London. Many houses were made of wood and stood very close together. A strong wind helped the fire move from street to street. People tried to carry their things away and some escaped by boat on the River Thames.\nThe fire lasted for several days. It destroyed thousands of homes and many important buildings, including the old St Paul’s Cathedral. After the fire, London had to build new houses. More buildings were made with brick and stone. Today there is a tall monument near the place where the fire began. Visitors can climb it and learn about this part of London’s history."
+    "instruction": "Read the whole text. Then answer the questions. You can look back at the text.",
+    "text": "In September 1666, London was a very different city from the London we know today. The streets were narrow and many houses were made of wood. The houses stood very close together. People lived, worked and sold things in the same streets. There were no modern fire engines like the ones we have today. When a fire started, people had to act quickly with the things they had.\n\nOne night, a fire began in a bakery in Pudding Lane. At first it was a small fire, but it did not stay small for long. A strong wind helped the flames move from one building to the next. Because the houses were so close, it was difficult to stop the fire. People woke up and saw flames and smoke outside. Some tried to save their clothes, money and other important things. Others simply wanted to get their families to a safe place.\n\nImagine you are a young person living in London at that time. You hear people in the street. Your family tells you to leave the house. You cannot take everything with you. Perhaps you take a bag, some food and a warm coat. Outside, many other families are doing the same thing. Some people carry their things on carts. Others go to the River Thames and leave by boat. The river is a way out of the busy streets.\n\nThe fire lasted for several days. It destroyed thousands of homes and many important buildings, including the old St Paul’s Cathedral. When the flames finally stopped, many people had no house to go back to. They needed food, a place to sleep and help from other people. London had to build much of the city again.\n\nAfter the fire, more buildings were made with brick and stone. These materials do not burn as easily as wood. Rebuilding the city took time, but people began to work and live there again. Today a tall monument stands near the place where the fire began. Visitors can go there and learn about the Great Fire.\n\nThe story is not only about a terrible fire. It is also about how a city changes after a disaster. When we look at London today, it is hard to imagine its streets full of smoke. But the history of the fire is still part of the city.",
+    "revision": 2
   },
   {
-    "code": "ENW1",
+    "code": "736XR4",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -542,7 +798,7 @@
     "support": "Hi … / I am in … / Today I visit … / It is … / I like … because …"
   },
   {
-    "code": "ENW2",
+    "code": "PW7JQV",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -563,7 +819,7 @@
     "support": "School starts at … / My favourite subject is … / After school I … / What …?"
   },
   {
-    "code": "ENS1",
+    "code": "9CS9WL",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -583,7 +839,7 @@
     "support": "Where is …? / Go straight. / Turn left. / What time …? / How much …?"
   },
   {
-    "code": "ENS2",
+    "code": "H89JA4",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -603,7 +859,7 @@
     "support": "Let’s … / I prefer … because … / How about …? / First …, then …"
   },
   {
-    "code": "WAK1",
+    "code": "W4UGXR",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -680,7 +936,7 @@
     "instruction": "Watch the video twice. Answer the questions."
   },
   {
-    "code": "WAK2",
+    "code": "ACE9YS",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -757,7 +1013,7 @@
     "instruction": "Watch the video twice. Answer the questions."
   },
   {
-    "code": "WAL1",
+    "code": "3BRKTH",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -880,7 +1136,7 @@
     "revision": 2
   },
   {
-    "code": "WAL2",
+    "code": "NKA75R",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1003,7 +1259,7 @@
     "revision": 2
   },
   {
-    "code": "WAR1",
+    "code": "C5Q8EN",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1011,59 +1267,105 @@
     "skill": "Reading",
     "title": "A castle for a day",
     "level": "A1",
-    "minutes": 10,
+    "minutes": 15,
     "questions": [
       {
-        "prompt": "When is the trip?",
+        "prompt": "What is the purpose of the text?",
+        "answer": "To give information about a school trip.",
         "options": [
-          "Saturday",
-          "Friday",
-          "Monday"
-        ],
-        "answer": "Friday"
+          "To give information about a school trip.",
+          "To tell a story about a king.",
+          "To sell tickets for a castle."
+        ]
       },
       {
-        "prompt": "What should you bring to stay dry?",
+        "prompt": "When must students be at the school entrance?",
+        "answer": "8:45",
         "options": [
-          "A raincoat",
-          "A notebook",
-          "A scarf"
-        ],
-        "answer": "A raincoat"
+          "9:00",
+          "8:45",
+          "10:00"
+        ]
       },
       {
-        "prompt": "Who tells you about castle life?",
+        "prompt": "What should students do with their bags on the bus?",
+        "answer": "Put them under their seats.",
         "options": [
-          "A student",
-          "The guide",
-          "The bus driver"
-        ],
-        "answer": "The guide"
+          "Give them to the guide.",
+          "Leave them at school.",
+          "Put them under their seats."
+        ]
       },
       {
-        "prompt": "Where is lunch if it rains?",
+        "prompt": "What will the group see first?",
+        "answer": "The outside and the stone walls.",
         "options": [
-          "On the wall",
-          "Outside",
-          "Next to the shop"
-        ],
-        "answer": "Next to the shop"
+          "The outside and the stone walls.",
+          "The big hall.",
+          "The shop."
+        ]
       },
       {
-        "prompt": "When do they leave the castle?",
+        "prompt": "When may students touch the objects?",
+        "answer": "When the guide says it is OK.",
         "options": [
-          "14:00",
-          "15:00",
-          "12:30"
-        ],
-        "answer": "14:00"
+          "At any time.",
+          "When the guide says it is OK.",
+          "When the teacher is outside."
+        ]
+      },
+      {
+        "prompt": "What must students bring for lunch?",
+        "answer": "A packed lunch and water.",
+        "options": [
+          "A plate and a knife.",
+          "Money for a café.",
+          "A packed lunch and water."
+        ]
+      },
+      {
+        "prompt": "Where will students eat if it rains?",
+        "answer": "In a room next to the shop.",
+        "options": [
+          "In a room next to the shop.",
+          "On the bus.",
+          "In the garden."
+        ]
+      },
+      {
+        "prompt": "Why are comfortable shoes important?",
+        "answer": "Some steps are old and narrow.",
+        "options": [
+          "Students must run to town.",
+          "Some steps are old and narrow.",
+          "Students will play football."
+        ]
+      },
+      {
+        "prompt": "How many students are in each worksheet group?",
+        "answer": "Three.",
+        "options": [
+          "Five.",
+          "Two.",
+          "Three."
+        ]
+      },
+      {
+        "prompt": "What time will the bus arrive back at school?",
+        "answer": "3:00 p.m.",
+        "options": [
+          "3:00 p.m.",
+          "2:00 p.m.",
+          "12:30 p.m."
+        ]
       }
     ],
-    "instruction": "Read the text. Answer the questions.",
-    "text": "Castle Day – a school trip\nOur class visits a castle near Cardiff on Friday. The bus leaves school at 9.00. Bring a packed lunch, a bottle of water and a raincoat. We visit the big hall and walk along the stone walls. The guide tells us about life in a castle. At 12.30 we have lunch outside if it is dry. If it rains, we eat in a small room next to the shop. You can buy a souvenir after lunch. The bus leaves the castle at 14.00 and arrives back at school at 15.00. Do not forget your bag!"
+    "instruction": "Read the whole text. Then answer the questions. You can look back at the text.",
+    "text": "Castle Day – Information for students\n\nOur class is going on a school trip to a castle near Cardiff on Friday. We are going to learn what life was like in a castle. Please read this message before the trip. It tells you what to bring and what we will do during the day.\n\nThe bus leaves school at nine o’clock. Be at the school entrance at a quarter to nine. Your teacher will check your name before you get on the bus. You can sit next to a friend, but please keep your bag under your seat. Do not leave rubbish on the bus. We will arrive at the castle at about ten o’clock.\n\nFirst, a guide will meet us at the entrance. We will walk around the outside of the castle and look at the stone walls. The guide will explain why the walls are so high. Then we will go into the big hall. There are tables, chairs and pictures in the hall. We will hear about the people who lived and worked in castles. You can ask the guide questions. Please do not touch the objects unless the guide says it is OK.\n\nAt half past twelve we will have lunch. Bring a packed lunch and a bottle of water. There is no time to buy lunch in town. If it is dry, we will eat outside in the garden. If it rains, we will eat in a small room next to the shop. Bring a raincoat because part of the visit is outside. Wear comfortable shoes. Some steps in the castle are old and narrow.\n\nAfter lunch, you will work in groups of three. Each group will look for five things on a worksheet. One person can read the questions, one can write the answers and one can look for information. You do not need a phone for this activity. At the end you can visit the shop. You may bring a little money for a souvenir, but you do not have to buy anything.\n\nThe bus leaves the castle at two o’clock. We will arrive back at school at three. Please check that you have your coat, lunch box and bag before you leave the bus. We hope you have a great day!",
+    "revision": 2
   },
   {
-    "code": "WAR2",
+    "code": "VHQAD6",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1071,59 +1373,105 @@
     "skill": "Reading",
     "title": "Two dragons",
     "level": "A2",
-    "minutes": 10,
+    "minutes": 20,
     "questions": [
       {
-        "prompt": "What does the king want to build?",
+        "prompt": "Why does the king choose a hill?",
+        "answer": "He can see the land around him.",
         "options": [
-          "A tower",
-          "A ship",
-          "A school"
-        ],
-        "answer": "A tower"
+          "He can see the land around him.",
+          "He wants to find a dragon.",
+          "He wants to live near the sea."
+        ]
       },
       {
-        "prompt": "Why is there a problem?",
+        "prompt": "What happens to the tower at night?",
+        "answer": "The walls fall down.",
         "options": [
-          "The king has no horse.",
+          "The workers paint it.",
           "The walls fall down.",
-          "The boy is lost."
-        ],
-        "answer": "The walls fall down."
+          "The king moves into it."
+        ]
       },
       {
-        "prompt": "What do the men find?",
+        "prompt": "How do the workers feel?",
+        "answer": "Tired.",
         "options": [
-          "Two dragons",
-          "Two kings",
-          "A red flag"
-        ],
-        "answer": "Two dragons"
+          "Cold because of snow.",
+          "Excited about a holiday.",
+          "Tired."
+        ]
       },
       {
-        "prompt": "Which dragon wins?",
+        "prompt": "Who has an idea about the problem?",
+        "answer": "A young boy.",
         "options": [
-          "The red dragon",
-          "Neither dragon",
-          "The white dragon"
-        ],
-        "answer": "The red dragon"
+          "A young boy.",
+          "A shopkeeper.",
+          "A soldier from France."
+        ]
       },
       {
-        "prompt": "What kind of story is this?",
+        "prompt": "What do the king’s men find?",
+        "answer": "Two dragons.",
         "options": [
-          "A legend",
-          "A true news report",
-          "A weather report"
-        ],
-        "answer": "A legend"
+          "A bag of money.",
+          "Two dragons.",
+          "A river."
+        ]
+      },
+      {
+        "prompt": "Which dragon is stronger at first?",
+        "answer": "The white dragon.",
+        "options": [
+          "Neither dragon.",
+          "The red dragon.",
+          "The white dragon."
+        ]
+      },
+      {
+        "prompt": "What does the boy say the red dragon represents?",
+        "answer": "The people of Wales and their strength.",
+        "options": [
+          "The people of Wales and their strength.",
+          "The king’s new tower.",
+          "The workers’ tools."
+        ]
+      },
+      {
+        "prompt": "Why does the text say there are different versions?",
+        "answer": "People tell legends in different ways.",
+        "options": [
+          "The flag has no symbol.",
+          "People tell legends in different ways.",
+          "The dragons are still alive."
+        ]
+      },
+      {
+        "prompt": "Where can you see the red dragon today?",
+        "answer": "On the Welsh flag.",
+        "options": [
+          "On the English flag.",
+          "On every castle wall.",
+          "On the Welsh flag."
+        ]
+      },
+      {
+        "prompt": "Which statement best describes the legend?",
+        "answer": "It is an old story with a meaning for Wales.",
+        "options": [
+          "It is an old story with a meaning for Wales.",
+          "It is proof that dragons are real.",
+          "It is a set of instructions for building a tower."
+        ]
       }
     ],
-    "instruction": "Read the text. Answer the questions.",
-    "text": "There is an old Welsh legend about two dragons. A king wants to build a strong tower, but the walls keep falling down. A young boy tells him that something is under the ground. The king’s men dig and find two dragons, one red and one white. The dragons begin to fight. At first the white dragon is stronger, but the red dragon wins in the end.\nPeople tell this story in different ways. The red dragon later becomes a symbol of Wales. Today it appears on the Welsh flag. You can also see dragons in pictures, on souvenirs and at sports events. The story is a legend, not a proven event from history."
+    "instruction": "Read the whole text. Then answer the questions. You can look back at the text.",
+    "text": "A long time ago, in an old Welsh legend, a king wants to build a strong tower. He chooses a hill because he thinks it is a good place to see the land around him. His workers carry stones to the hill and begin to build. They work all day. But in the morning, when they return, the walls are on the ground again. They try a second time. The same thing happens. The king is angry and the workers are tired. Nobody understands what is happening.\n\nOne day, a young boy comes to the hill. He tells the king that there is something under the ground. The king does not believe him at first. How can something under the ground stop a tower from standing? But he has no better idea, so he asks his men to dig. They dig deeper and deeper. In the legend they find two dragons under the hill. One is red and the other is white. Now the boy explains that the dragons are fighting, and their movement is making the tower fall.\n\nThe dragons come out and begin to fight. The king and his men watch from a safe place. At first, the white dragon is stronger. The red dragon seems to be losing. But it does not stop fighting. After a long fight the red dragon wins. The people who are watching are surprised. The boy says that the fight has a special meaning. The red dragon is a sign of the people of Wales and their strength.\n\nThis is one version of the legend. People tell the story in different ways. Some versions give the people different names or tell the events a little differently. A legend is a story that people pass on over time. It is not the same as a proven event from history. We cannot say that two real dragons lived under a hill!\n\nToday, the red dragon is an important symbol of Wales. You can see it on the Welsh flag. People carry the flag at sports events and put pictures of the dragon on gifts and souvenirs. The dragon is an old symbol, but it is still part of Welsh life today. Many people enjoy hearing the story and telling it to a new generation.",
+    "revision": 2
   },
   {
-    "code": "WAW1",
+    "code": "ARB683",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1144,7 +1492,7 @@
     "support": "Its name is … / It has … / It lives … / It can …"
   },
   {
-    "code": "WAW2",
+    "code": "69PELQ",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1164,7 +1512,7 @@
     "support": "Visit … / We are open from … to … / You can … / A ticket costs …"
   },
   {
-    "code": "WAS1",
+    "code": "9XW4C8",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1184,7 +1532,7 @@
     "support": "It has … / What colour …? / How many …?"
   },
   {
-    "code": "WAS2",
+    "code": "9NUQUK",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1204,7 +1552,7 @@
     "support": "I would like to … / We need … / If it rains … / Let’s …"
   },
   {
-    "code": "SCK1",
+    "code": "4YDW7E",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1281,7 +1629,7 @@
     "instruction": "Watch the video twice. Answer the questions."
   },
   {
-    "code": "SCK2",
+    "code": "AYNUXP",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1358,7 +1706,7 @@
     "instruction": "Watch the video twice. Answer the questions."
   },
   {
-    "code": "SCL1",
+    "code": "EXU6TX",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1481,7 +1829,7 @@
     "revision": 2
   },
   {
-    "code": "SCL2",
+    "code": "TFGKXB",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1604,7 +1952,7 @@
     "revision": 2
   },
   {
-    "code": "SCR1",
+    "code": "22DSN4",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1612,59 +1960,105 @@
     "skill": "Reading",
     "title": "A Nessie diary",
     "level": "A1",
-    "minutes": 10,
+    "minutes": 15,
     "questions": [
       {
-        "prompt": "Where are they staying?",
+        "prompt": "What can the writer see from the bedroom?",
+        "answer": "The water of Loch Ness.",
         "options": [
-          "On a boat",
-          "Near Loch Ness",
-          "In London"
-        ],
-        "answer": "Near Loch Ness"
+          "The water of Loch Ness.",
+          "A busy railway station.",
+          "A large castle hall."
+        ]
       },
       {
-        "prompt": "What does Dad think?",
+        "prompt": "What does Dad think about Nessie?",
+        "answer": "It is just a story.",
         "options": [
-          "Nessie is in the house.",
-          "Nessie is just a story.",
-          "Nessie is a fish."
-        ],
-        "answer": "Nessie is just a story."
+          "It is a large fish he caught.",
+          "It is just a story.",
+          "It lives in the house."
+        ]
       },
       {
-        "prompt": "When do they take a boat trip?",
+        "prompt": "Why does the writer put a camera by the bed?",
+        "answer": "To be ready to look for Nessie.",
         "options": [
-          "Wednesday evening",
-          "Monday morning",
-          "Tuesday afternoon"
-        ],
-        "answer": "Tuesday afternoon"
+          "To sell it the next morning.",
+          "To take photos of breakfast.",
+          "To be ready to look for Nessie."
+        ]
       },
       {
-        "prompt": "What is the dark thing?",
+        "prompt": "What did the family do after lunch on Tuesday?",
+        "answer": "They went on a boat trip.",
         "options": [
-          "A piece of wood",
-          "A boat",
-          "A monster"
-        ],
-        "answer": "A piece of wood"
+          "They went on a boat trip.",
+          "They drove home.",
+          "They went shopping."
+        ]
       },
       {
-        "prompt": "Who gets the toy monster?",
+        "prompt": "Why did the writer sit near the window?",
+        "answer": "To see the water.",
         "options": [
-          "A friend",
-          "The little sister",
-          "Dad"
-        ],
-        "answer": "The little sister"
+          "To speak to the captain.",
+          "To see the water.",
+          "To eat a sandwich."
+        ]
+      },
+      {
+        "prompt": "What was the dark object in the water?",
+        "answer": "A piece of wood.",
+        "options": [
+          "A small boat.",
+          "A real monster.",
+          "A piece of wood."
+        ]
+      },
+      {
+        "prompt": "What did Dad say after they looked again?",
+        "answer": "It is good to look carefully.",
+        "options": [
+          "It is good to look carefully.",
+          "The writer should stop taking photos.",
+          "The monster is definitely real."
+        ]
+      },
+      {
+        "prompt": "Why did they go to a shop on Wednesday morning?",
+        "answer": "It was raining.",
+        "options": [
+          "The boat was too expensive.",
+          "It was raining.",
+          "They had no food."
+        ]
+      },
+      {
+        "prompt": "Why did the writer buy a toy for the sister?",
+        "answer": "She had lost her favourite toy.",
+        "options": [
+          "She had found a real monster.",
+          "She wanted to sell it.",
+          "She had lost her favourite toy."
+        ]
+      },
+      {
+        "prompt": "What does the writer learn at the end?",
+        "answer": "A holiday can be fun without finding Nessie.",
+        "options": [
+          "A holiday can be fun without finding Nessie.",
+          "Scotland is only interesting because of Nessie.",
+          "Photos always prove what you see."
+        ]
       }
     ],
-    "instruction": "Read the text. Answer the questions.",
-    "text": "Monday\nWe are staying in a small house near Loch Ness. It is cold but the lake looks beautiful. Dad thinks Nessie is just a story. I want to find out for myself.\nTuesday\nWe take a boat trip in the afternoon. I see something dark in the water and take a photo. When I look again, it is only a piece of wood!\nWednesday\nWe visit a shop and buy a small green monster for my little sister. She loves it. I still have no photo of a real monster, but I have a great holiday."
+    "instruction": "Read the whole text. Then answer the questions. You can look back at the text.",
+    "text": "Monday\n\nWe arrived at our holiday house near Loch Ness this afternoon. The house is small, but my room has a window with a view of the water. It is cold here, and there are clouds over the hills. Dad says we are lucky because it is not raining. At dinner I asked him about Nessie, the famous monster. He thinks it is just a story. Mum says it is fun to look for the monster, even if it is not real. I want to find out for myself. I put my camera and a notebook next to my bed so I will be ready tomorrow.\n\nTuesday\n\nThis morning we walked along the lake. It was very quiet. I wrote down everything I saw: two birds, a little boat and some fish in the water near the land. After lunch we went on a boat trip. The guide told us about Loch Ness and the stories people tell about it. I sat near the window because I wanted to see the water. Suddenly I saw something dark. It was long and it moved a little. I quickly took a photo and shouted to Dad. When we looked again, we saw that it was only a piece of wood. Dad smiled, but he did not laugh at me. He said it was good to look carefully before deciding what something is.\n\nWednesday\n\nIt rained this morning, so we went to a little shop instead of walking by the lake. There were pictures of Nessie, books and toy monsters. My little sister chose a green monster with a long neck. I bought it for her because she had lost her favourite toy before the holiday. She was very happy. I also looked at a book with old pictures of the lake. Some people say they have seen a monster, but the pictures do not make everyone believe the stories.\n\nIn the evening we went back to the lake. The sun came out for a few minutes, and the water looked beautiful. I took one last photo. I still have no picture of a real monster, but I have a great holiday. Next time I visit Scotland, I want to explore another place too. Perhaps I do not need a monster to have an adventure.",
+    "revision": 2
   },
   {
-    "code": "SCR2",
+    "code": "JL8R76",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1672,59 +2066,105 @@
     "skill": "Reading",
     "title": "Edinburgh in one day",
     "level": "A2",
-    "minutes": 10,
+    "minutes": 20,
     "questions": [
       {
-        "prompt": "Where is the castle?",
+        "prompt": "Why does the writer suggest making a plan?",
+        "answer": "You cannot see everything in one day.",
         "options": [
-          "On a high rock",
-          "Under a river",
-          "On an island"
-        ],
-        "answer": "On a high rock"
+          "You cannot see everything in one day.",
+          "All the streets are closed.",
+          "There are no interesting places."
+        ]
+      },
+      {
+        "prompt": "Where is Edinburgh Castle?",
+        "answer": "On a high rock in the city centre.",
+        "options": [
+          "Inside a museum.",
+          "On a high rock in the city centre.",
+          "Next to a beach."
+        ]
+      },
+      {
+        "prompt": "What should you check before entering the castle?",
+        "answer": "Opening times and ticket information.",
+        "options": [
+          "The price of sandwiches.",
+          "The weather in London.",
+          "Opening times and ticket information."
+        ]
+      },
+      {
+        "prompt": "What can you do if you want a shorter castle visit?",
+        "answer": "Enjoy the view and walk to the next stop.",
+        "options": [
+          "Enjoy the view and walk to the next stop.",
+          "Walk to a different country.",
+          "Stay inside all day."
+        ]
       },
       {
         "prompt": "What is the Royal Mile?",
+        "answer": "A street with old buildings and shops.",
         "options": [
-          "A castle",
-          "A hill",
-          "A street"
-        ],
-        "answer": "A street"
+          "A hill outside Scotland.",
+          "A street with old buildings and shops.",
+          "A boat trip."
+        ]
       },
       {
-        "prompt": "Where can you learn about city history?",
+        "prompt": "Why might you visit a museum?",
+        "answer": "To learn about people in the past.",
         "options": [
-          "A museum",
-          "An airport",
-          "A football pitch"
-        ],
-        "answer": "A museum"
+          "To buy walking shoes.",
+          "To climb a steep hill.",
+          "To learn about people in the past."
+        ]
       },
       {
-        "prompt": "Why should you wear good shoes?",
+        "prompt": "Why should you take water at lunch?",
+        "answer": "You may walk more in the afternoon.",
         "options": [
-          "The path can be steep.",
-          "The shops are closed.",
-          "The museum is wet."
-        ],
-        "answer": "The path can be steep."
+          "You may walk more in the afternoon.",
+          "There is no water in Edinburgh.",
+          "You must feed the birds."
+        ]
       },
       {
-        "prompt": "What should visitors check before visiting?",
+        "prompt": "What should you wear for Arthur’s Seat?",
+        "answer": "Good shoes and a coat.",
         "options": [
-          "The colour of the castle",
-          "The price of shoes",
-          "Opening times"
-        ],
-        "answer": "Opening times"
+          "A school uniform.",
+          "Good shoes and a coat.",
+          "Swimming clothes."
+        ]
+      },
+      {
+        "prompt": "What is a good choice in bad weather?",
+        "answer": "An indoor activity.",
+        "options": [
+          "A picnic in heavy rain.",
+          "A long walk up a windy hill.",
+          "An indoor activity."
+        ]
+      },
+      {
+        "prompt": "What is the writer’s main advice?",
+        "answer": "Choose a few places you really enjoy.",
+        "options": [
+          "Choose a few places you really enjoy.",
+          "Visit every attraction in one day.",
+          "Always spend the whole day in the castle."
+        ]
       }
     ],
-    "instruction": "Read the text. Answer the questions.",
-    "text": "Edinburgh is the capital of Scotland. There is a famous castle on a high rock in the city centre. From the castle you can walk down a street called the Royal Mile. Along the street there are shops, cafés and old buildings. If you like history, you can learn about life in the city in one of its museums.\nFor a quiet afternoon, visit a park or walk up a hill called Arthur’s Seat. The path can be steep and windy, so wear good shoes. You can see much of Edinburgh from the top. If the weather is bad, choose an indoor activity instead. Remember to check opening times before visiting a museum or the castle."
+    "instruction": "Read the whole text. Then answer the questions. You can look back at the text.",
+    "text": "Edinburgh is the capital of Scotland. If you have only one day in the city, you cannot see everything. But you can visit several interesting places if you make a simple plan. Here are some ideas for a day in Edinburgh. Choose the ones that fit your interests and the weather.\n\nMorning: start with Edinburgh Castle. It stands on a high rock in the city centre. From near the castle you can see many buildings and streets below you. If you want to go inside, check the opening times and ticket information before your visit. A castle visit can take a long time if you stop to read all the information. If you prefer a shorter visit, you can enjoy the view and walk to your next stop.\n\nFrom the castle, walk down the Royal Mile. It is a street with old buildings, small shops and cafés. You can stop to look at souvenirs or buy a drink. If you like history, pay attention to the buildings around you. They are part of the old city. You might also choose a museum nearby. A museum is a good place to learn more about the people who lived in Edinburgh in the past.\n\nLunch: choose a café or bring sandwiches. If the weather is dry, eating outside can be a nice way to rest. Remember that you still have an afternoon of walking ahead of you. Take some water and do not try to visit too many places at once.\n\nAfternoon: if you enjoy nature, you could go to a park or walk up a hill called Arthur’s Seat. The path can be steep and windy. Wear good shoes and take a coat. Do not choose this walk if the weather is very bad or if you do not like long walks. On a clear day, the view from the top is a lovely way to see the city. If you want a quieter afternoon, a short walk in a park is another good choice.\n\nIf it rains, choose an indoor activity instead. You could spend more time in a museum or sit in a café and write postcards. A good day in Edinburgh is not about doing everything. It is about choosing a few places you really enjoy. Before you leave, check that you know how to get back to your hotel or station.",
+    "revision": 2
   },
   {
-    "code": "SCW1",
+    "code": "Z52K8W",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1745,7 +2185,7 @@
     "support": "Missing! / It has … / Last seen … / It likes … / Tell …"
   },
   {
-    "code": "SCW2",
+    "code": "5EB9RW",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1765,7 +2205,7 @@
     "support": "Today I … / In the morning … / After lunch … / My favourite part is …"
   },
   {
-    "code": "SCS1",
+    "code": "L27RFE",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1785,7 +2225,7 @@
     "support": "When …? / Where …? / What colour …? / How big …?"
   },
   {
-    "code": "SCS2",
+    "code": "ZHEQQP",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1805,7 +2245,7 @@
     "support": "I prefer … because … / What about you? / Shall we watch …?"
   },
   {
-    "code": "IRK1",
+    "code": "MG7XZX",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1882,7 +2322,7 @@
     "instruction": "Watch the video twice. Answer the questions."
   },
   {
-    "code": "IRK2",
+    "code": "YDF8MH",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -1959,7 +2399,7 @@
     "instruction": "Watch the video twice. Answer the questions."
   },
   {
-    "code": "IRL1",
+    "code": "6N86FX",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -2082,7 +2522,7 @@
     "revision": 2
   },
   {
-    "code": "IRL2",
+    "code": "UZ3E9H",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -2205,7 +2645,7 @@
     "revision": 2
   },
   {
-    "code": "IRR1",
+    "code": "VD4ZY2",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -2213,59 +2653,105 @@
     "skill": "Reading",
     "title": "Finn and the giant",
     "level": "A2",
-    "minutes": 10,
+    "minutes": 20,
     "questions": [
       {
-        "prompt": "Why does Finn run home?",
+        "prompt": "Where does Finn live?",
+        "answer": "On the coast of Ireland.",
         "options": [
-          "He loses his shoes.",
-          "The other giant is very big.",
-          "It starts to snow."
-        ],
-        "answer": "The other giant is very big."
+          "On the coast of Ireland.",
+          "In a castle in Wales.",
+          "In a town in England."
+        ]
       },
       {
-        "prompt": "Who has an idea?",
+        "prompt": "Why does Finn want to meet the other giant?",
+        "answer": "To show how strong he is.",
         "options": [
-          "A fisherman",
-          "His wife",
-          "His brother"
-        ],
-        "answer": "His wife"
+          "To ask for a job.",
+          "To show how strong he is.",
+          "To buy some stones."
+        ]
+      },
+      {
+        "prompt": "What stops Finn from simply walking to Scotland?",
+        "answer": "The sea.",
+        "options": [
+          "A forest.",
+          "A city wall.",
+          "The sea."
+        ]
+      },
+      {
+        "prompt": "What does Finn build?",
+        "answer": "A path of stones.",
+        "options": [
+          "A path of stones.",
+          "A large boat.",
+          "A wooden house."
+        ]
+      },
+      {
+        "prompt": "Why does Finn run home?",
+        "answer": "The other giant is much bigger than expected.",
+        "options": [
+          "The path is too cold.",
+          "The other giant is much bigger than expected.",
+          "He has forgotten his lunch."
+        ]
+      },
+      {
+        "prompt": "Who makes a clever plan?",
+        "answer": "Finn’s wife.",
+        "options": [
+          "A visitor.",
+          "The Scottish giant.",
+          "Finn’s wife."
+        ]
       },
       {
         "prompt": "What does Finn pretend to be?",
+        "answer": "A baby.",
         "options": [
-          "A sailor",
-          "A baby",
-          "A king"
-        ],
-        "answer": "A baby"
+          "A baby.",
+          "A soldier.",
+          "A fisherman."
+        ]
       },
       {
-        "prompt": "Why is the Scottish giant afraid?",
+        "prompt": "Why does the Scottish giant become afraid?",
+        "answer": "He thinks the baby’s father must be enormous.",
         "options": [
-          "He sees a dragon.",
-          "He cannot swim.",
-          "He thinks the father is huge."
-        ],
-        "answer": "He thinks the father is huge."
+          "He cannot find the sea.",
+          "He thinks the baby’s father must be enormous.",
+          "He sees a real monster."
+        ]
       },
       {
-        "prompt": "What is the real origin of the rocks?",
+        "prompt": "What happens to the path in the legend?",
+        "answer": "The Scottish giant breaks it.",
         "options": [
-          "Volcanic activity",
-          "A giant’s hammer",
-          "A shipwreck"
-        ],
-        "answer": "Volcanic activity"
+          "Visitors build houses on it.",
+          "Finn paints it red.",
+          "The Scottish giant breaks it."
+        ]
+      },
+      {
+        "prompt": "How did the real rocks form?",
+        "answer": "Through volcanic activity.",
+        "options": [
+          "Through volcanic activity.",
+          "Through a school project.",
+          "Through the work of giants."
+        ]
       }
     ],
-    "instruction": "Read the text. Answer the questions.",
-    "text": "In an Irish legend, a giant called Finn McCool hears about a giant across the sea in Scotland. Finn builds a path of stones across the water. But when he sees how big the other giant is, he runs home. His wife has an idea. She dresses Finn like a baby and puts him in a bed.\nThe Scottish giant comes to the house. When he sees the enormous baby, he thinks its father must be much bigger. He becomes afraid and runs back to Scotland. In the story he breaks the stone path as he runs. People use this legend to explain the Giant’s Causeway, but the real rocks formed through volcanic activity."
+    "instruction": "Read the whole text. Then answer the questions. You can look back at the text.",
+    "text": "There is an Irish legend about a giant called Finn McCool. Finn lives on the coast of Ireland. He is strong and proud, and he likes to think he is the greatest giant in the world. One day he hears about another giant who lives across the sea in Scotland. The other giant is called Benandonner in many versions of the story. Finn wants to meet him and show him how strong he is.\n\nBut there is a problem: the sea is between Ireland and Scotland. Finn cannot simply walk across the water. So he begins to build a path of large stones. In the legend, the stones are so big that only a giant can move them. He works hard and makes a way across the sea. When the path is ready, Finn starts to walk towards Scotland.\n\nAs he gets closer, he sees the other giant. Benandonner is much bigger than Finn expected. Finn suddenly feels afraid. He does not want to fight a giant who is so large. He turns around and runs home as fast as he can. He tells his wife what has happened. She listens to him and thinks of a clever plan. She does not want Finn to fight either.\n\nShe finds some clothes for Finn and dresses him like a baby. She puts him in a large bed and tells him to be quiet. When the Scottish giant comes to the house, Finn’s wife opens the door. She explains that Finn is not there, but his baby is sleeping inside. The giant looks at the baby. He is surprised because the baby is enormous! He thinks that if this is only the child, the father must be much bigger. He does not want to meet the father at all.\n\nBenandonner runs back to Scotland. In the story he breaks the stone path as he runs so that Finn cannot follow him. Finn and his wife are safe. Finn learns that being clever can be more useful than being strong.\n\nPeople use the legend to explain the unusual rocks at the Giant’s Causeway in Northern Ireland. The rocks are real, but the giants are part of a story. In reality the rocks formed through volcanic activity. Visitors can see the stones today and think about both the natural history and the old legend.",
+    "revision": 2
   },
   {
-    "code": "IRR2",
+    "code": "V9LEGT",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -2273,59 +2759,105 @@
     "skill": "Reading",
     "title": "A festival invitation",
     "level": "A1",
-    "minutes": 10,
+    "minutes": 15,
     "questions": [
       {
-        "prompt": "Where is the event?",
+        "prompt": "Who is the afternoon for?",
+        "answer": "Everyone in the school.",
         "options": [
-          "Sports centre",
-          "School hall",
-          "Town park"
-        ],
-        "answer": "School hall"
+          "Everyone in the school.",
+          "Only students from Ireland.",
+          "Only music teachers."
+        ]
       },
       {
-        "prompt": "What starts at two?",
+        "prompt": "What must students wear?",
+        "answer": "There is no special costume needed.",
         "options": [
-          "Music",
-          "Dancing",
-          "A quiz"
-        ],
-        "answer": "Dancing"
+          "Special dancing shoes.",
+          "There is no special costume needed.",
+          "A green costume."
+        ]
       },
       {
-        "prompt": "Do you need special shoes?",
+        "prompt": "When does the music programme start?",
+        "answer": "1:00 p.m.",
         "options": [
-          "Yes",
-          "Only green shoes",
-          "No"
-        ],
-        "answer": "No"
+          "2:00 p.m.",
+          "3:00 p.m.",
+          "1:00 p.m."
+        ]
       },
       {
-        "prompt": "How much is entry?",
+        "prompt": "Why should students arrive a little early?",
+        "answer": "To get a seat near the front.",
         "options": [
-          "£3",
-          "Free",
-          "£5"
-        ],
-        "answer": "Free"
+          "To get a seat near the front.",
+          "To clean the art room.",
+          "To make cakes."
+        ]
       },
       {
-        "prompt": "When must you tell your teacher?",
+        "prompt": "When can students ask the musicians questions?",
+        "answer": "After the music finishes.",
         "options": [
-          "After the event",
-          "By Wednesday",
-          "On Friday"
-        ],
-        "answer": "By Wednesday"
+          "While the music is playing.",
+          "After the music finishes.",
+          "Only the next day."
+        ]
+      },
+      {
+        "prompt": "What can students do instead of dancing?",
+        "answer": "Make a card in the art room.",
+        "options": [
+          "Go home immediately.",
+          "Play football outside.",
+          "Make a card in the art room."
+        ]
+      },
+      {
+        "prompt": "Where is the quiz?",
+        "answer": "Classroom 12.",
+        "options": [
+          "Classroom 12.",
+          "The art room.",
+          "The school entrance."
+        ]
+      },
+      {
+        "prompt": "How many students can work together in the quiz?",
+        "answer": "Two.",
+        "options": [
+          "Four.",
+          "Two.",
+          "Five."
+        ]
+      },
+      {
+        "prompt": "Which drink is free?",
+        "answer": "Water.",
+        "options": [
+          "Tea.",
+          "Juice.",
+          "Water."
+        ]
+      },
+      {
+        "prompt": "Why must students tell their teacher by Wednesday?",
+        "answer": "The school needs to know how many people will come.",
+        "options": [
+          "The school needs to know how many people will come.",
+          "The quiz is on Wednesday.",
+          "The music group needs new members."
+        ]
       }
     ],
-    "instruction": "Read the text. Answer the questions.",
-    "text": "Come to our school’s Irish culture afternoon!\nDate: Friday 19 March (fictional event)\nTime: 13.00–16.00\nPlace: school hall\nAt one o’clock, the music group plays traditional tunes. At two, you can try Irish dancing. You do not need special shoes. At three, there is a short quiz about Ireland and Northern Ireland. You can buy juice and small cakes at the food table. Entry is free, but please tell your teacher by Wednesday if you want to come. Bring a friend and wear something green if you like. Everyone is welcome!"
+    "instruction": "Read the whole text. Then answer the questions. You can look back at the text.",
+    "text": "Come to our school’s Irish culture afternoon!\n\nDate: Friday 19 March (fictional school event)\nTime: 13.00–16.00\nPlace: school hall and two classrooms\n\nOur school is organising a special afternoon about Ireland and Northern Ireland. You can listen to music, try dancing and learn about places and traditions. You do not need to know much about Ireland before you come. The activities are for everyone in our school. Bring a friend and wear something green if you like. You do not have to wear a special costume.\n\nThe programme starts at one o’clock in the school hall. Our music group will play traditional tunes. They have practised for several weeks. Please arrive a few minutes early if you want a seat near the front. After the music, the group will show you some of their instruments and explain how they work. You can ask questions, but please wait until the music has finished.\n\nAt two o’clock, you can try Irish dancing in the hall. A teacher will show you some easy steps. You do not need special shoes, but please wear shoes that are comfortable. If you do not want to dance, you can watch or visit the art room. In the art room, you can make a small green card for a friend. All the paper and pencils are ready for you.\n\nAt three o’clock, there will be a short quiz in classroom 12. The questions are about Ireland and Northern Ireland. You can work with one other student. The quiz is for fun, so do not worry if you do not know every answer. After the quiz, you can look at a display of pictures and maps. You will find information about places such as Belfast and Dublin.\n\nThere is a food table in the hall from half past one until half past three. You can buy juice and small cakes. Water is free. If you have a food allergy, please ask a teacher before you buy something. Entry to the festival is free, but please tell your teacher by Wednesday if you want to come. We need to know how many people to expect. You can leave at four o’clock when the event ends. We hope to see you there!",
+    "revision": 2
   },
   {
-    "code": "IRW1",
+    "code": "F8SU5K",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -2345,7 +2877,7 @@
     "support": "Come to … / It starts at … / You can … / Please bring …"
   },
   {
-    "code": "IRW2",
+    "code": "U2SYC4",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -2365,7 +2897,7 @@
     "support": "I travel by … / First … / Then … / I eat … / Tomorrow …"
   },
   {
-    "code": "IRS1",
+    "code": "9PQ2TJ",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",
@@ -2385,7 +2917,7 @@
     "support": "What time …? / Where …? / How much …?"
   },
   {
-    "code": "IRS2",
+    "code": "9EETUF",
     "year": "MAVO 1",
     "mission": 3,
     "missionTitle": "The UK",

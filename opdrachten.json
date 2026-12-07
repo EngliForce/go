@@ -1,0 +1,2407 @@
+[
+  {
+    "code": "ENK1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Watching",
+    "title": "Three London sights",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "What is Big Ben?",
+        "options": [
+          "A bridge",
+          "A bell",
+          "A bus"
+        ],
+        "answer": "A bell"
+      },
+      {
+        "prompt": "What shape is the London Eye?",
+        "options": [
+          "A square",
+          "A wheel",
+          "A triangle"
+        ],
+        "answer": "A wheel"
+      },
+      {
+        "prompt": "How many towers can you see on Tower Bridge?",
+        "options": [
+          "Two",
+          "Four",
+          "One"
+        ],
+        "answer": "Two"
+      },
+      {
+        "prompt": "Why can the bridge open?",
+        "options": [
+          "For bikes",
+          "For tall boats",
+          "For trains"
+        ],
+        "answer": "For tall boats"
+      },
+      {
+        "prompt": "How many floors does the red bus have?",
+        "options": [
+          "Two",
+          "Three",
+          "One"
+        ],
+        "answer": "Two"
+      },
+      {
+        "prompt": "Look at the red bus. What colour are the windows?",
+        "answer": "Light blue",
+        "options": [
+          "Green",
+          "Yellow",
+          "Light blue"
+        ]
+      },
+      {
+        "prompt": "Look at the clock face. What shape is it?",
+        "answer": "Round",
+        "options": [
+          "Triangular",
+          "Square",
+          "Round"
+        ]
+      }
+    ],
+    "instruction": "Watch the video twice. Answer the questions."
+  },
+  {
+    "code": "ENK2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Watching",
+    "title": "A match day",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "What colour is Ben’s shirt?",
+        "options": [
+          "Blue",
+          "Red",
+          "Green"
+        ],
+        "answer": "Blue"
+      },
+      {
+        "prompt": "What does Mia wear?",
+        "options": [
+          "A scarf",
+          "A coat",
+          "A hat"
+        ],
+        "answer": "A scarf"
+      },
+      {
+        "prompt": "Where does Ben sit?",
+        "options": [
+          "Next to the coach",
+          "Behind the goal",
+          "Outside the stadium"
+        ],
+        "answer": "Behind the goal"
+      },
+      {
+        "prompt": "What does Mia buy?",
+        "options": [
+          "Water",
+          "A sandwich",
+          "A football"
+        ],
+        "answer": "Water"
+      },
+      {
+        "prompt": "How do they go home?",
+        "options": [
+          "By bus",
+          "On foot",
+          "By train"
+        ],
+        "answer": "By bus"
+      },
+      {
+        "prompt": "Look at the football. What colour is the shape in its centre?",
+        "answer": "Dark blue",
+        "options": [
+          "Red",
+          "Yellow",
+          "Dark blue"
+        ]
+      },
+      {
+        "prompt": "Look at the scoreboard. What colour are the numbers?",
+        "answer": "White",
+        "options": [
+          "Green",
+          "White",
+          "Orange"
+        ]
+      }
+    ],
+    "instruction": "Watch the video twice. Answer the questions."
+  },
+  {
+    "code": "ENL1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Listening",
+    "title": "A ticket to London",
+    "level": "A1",
+    "minutes": 20,
+    "questions": [
+      {
+        "prompt": "Who goes to London with Ben?",
+        "options": [
+          "His mum",
+          "His sister",
+          "His dad"
+        ],
+        "answer": "His mum"
+      },
+      {
+        "prompt": "How do they get to the station?",
+        "options": [
+          "On foot",
+          "By car",
+          "By bus"
+        ],
+        "answer": "By car"
+      },
+      {
+        "prompt": "Why do they go to the ticket office?",
+        "options": [
+          "They have lost their tickets.",
+          "The station shop is closed.",
+          "There is a problem with the machines."
+        ],
+        "answer": "There is a problem with the machines."
+      },
+      {
+        "prompt": "What kind of tickets does Mum buy?",
+        "options": [
+          "Two adult tickets",
+          "Two child tickets",
+          "One adult and one child ticket"
+        ],
+        "answer": "One adult and one child ticket"
+      },
+      {
+        "prompt": "When is the next train?",
+        "options": [
+          "10:15",
+          "10:50",
+          "10:00"
+        ],
+        "answer": "10:15"
+      },
+      {
+        "prompt": "How much do both tickets cost?",
+        "options": [
+          "Thirty pounds",
+          "Twenty pounds",
+          "Twelve pounds"
+        ],
+        "answer": "Twenty pounds"
+      },
+      {
+        "prompt": "What does Ben buy in the shop?",
+        "options": [
+          "A cake",
+          "An apple",
+          "A cheese sandwich"
+        ],
+        "answer": "A cheese sandwich"
+      },
+      {
+        "prompt": "Why do they go to another platform?",
+        "options": [
+          "The departure platform changes.",
+          "They are on the wrong train.",
+          "They want to buy a drink."
+        ],
+        "answer": "The departure platform changes."
+      },
+      {
+        "prompt": "Which platform does the train leave from in the end?",
+        "options": [
+          "Five",
+          "Six",
+          "Four"
+        ],
+        "answer": "Six"
+      },
+      {
+        "prompt": "Why does Ben sit near the door?",
+        "options": [
+          "The window seats are full.",
+          "He does not like looking outside.",
+          "He wants to talk to the driver."
+        ],
+        "answer": "The window seats are full."
+      },
+      {
+        "prompt": "What do they decide to visit first?",
+        "options": [
+          "The museum",
+          "The park",
+          "The London Eye"
+        ],
+        "answer": "The London Eye"
+      },
+      {
+        "prompt": "Why do they have time for a walk?",
+        "options": [
+          "Their train leaves in an hour.",
+          "The museum opens at midday.",
+          "The London Eye is closed."
+        ],
+        "answer": "The museum opens at midday."
+      }
+    ],
+    "instruction": "Read all the questions first. Listen to the whole recording twice. Choose the best answer for each question.",
+    "revision": 2
+  },
+  {
+    "code": "ENL2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Listening",
+    "title": "After school in York",
+    "level": "A2",
+    "minutes": 20,
+    "questions": [
+      {
+        "prompt": "Where does Ellie live?",
+        "options": [
+          "London",
+          "Cardiff",
+          "York"
+        ],
+        "answer": "York"
+      },
+      {
+        "prompt": "Who walks to school with Ellie?",
+        "options": [
+          "Sam",
+          "Her dad",
+          "Her younger brother"
+        ],
+        "answer": "Her younger brother"
+      },
+      {
+        "prompt": "When does she finish school on Tuesdays?",
+        "options": [
+          "3:00",
+          "4:30",
+          "3:30"
+        ],
+        "answer": "3:30"
+      },
+      {
+        "prompt": "Why is the library closed?",
+        "options": [
+          "There is a school party inside.",
+          "The workers are putting new books on shelves.",
+          "It closes early every Tuesday."
+        ],
+        "answer": "The workers are putting new books on shelves."
+      },
+      {
+        "prompt": "Why do they choose the park instead of the café?",
+        "options": [
+          "Sam does not like cafés.",
+          "Ellie does not have much money.",
+          "The café is too far away."
+        ],
+        "answer": "Ellie does not have much money."
+      },
+      {
+        "prompt": "What does Sam buy on the way?",
+        "options": [
+          "A sandwich",
+          "A bottle of water",
+          "A football"
+        ],
+        "answer": "A bottle of water"
+      },
+      {
+        "prompt": "Why is Sam taking pictures?",
+        "options": [
+          "He wants to sell his camera.",
+          "He is making a birthday card.",
+          "He needs them for a school poster."
+        ],
+        "answer": "He needs them for a school poster."
+      },
+      {
+        "prompt": "Why are the duck pictures too dark?",
+        "options": [
+          "Sam's camera is broken.",
+          "The sky is grey.",
+          "The ducks are under a bridge."
+        ],
+        "answer": "The sky is grey."
+      },
+      {
+        "prompt": "What happens when Maya arrives?",
+        "options": [
+          "Her dog runs after the football.",
+          "She asks Ellie to go to the library.",
+          "Her sister takes Sam's camera."
+        ],
+        "answer": "Her dog runs after the football."
+      },
+      {
+        "prompt": "Why do Maya and her sister leave?",
+        "options": [
+          "Their dog is wet.",
+          "They need to buy dinner.",
+          "They want to play inside the library."
+        ],
+        "answer": "Their dog is wet."
+      },
+      {
+        "prompt": "What do Ellie and Sam do at Ellie's house?",
+        "options": [
+          "Their English homework",
+          "They watch a film.",
+          "Their art poster"
+        ],
+        "answer": "Their English homework"
+      },
+      {
+        "prompt": "Which photo does Ellie like best?",
+        "options": [
+          "The dog with the football",
+          "The large tree",
+          "The ducks in the river"
+        ],
+        "answer": "The dog with the football"
+      }
+    ],
+    "instruction": "Read all the questions first. Listen to the whole recording twice. Choose the best answer for each question.",
+    "revision": 2
+  },
+  {
+    "code": "ENR1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Reading",
+    "title": "A day out in London",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "Who writes the message?",
+        "options": [
+          "Jamie",
+          "Mum",
+          "Alex"
+        ],
+        "answer": "Jamie"
+      },
+      {
+        "prompt": "Why does the brother wait?",
+        "options": [
+          "He does not like heights.",
+          "He is hungry.",
+          "He wants to sleep."
+        ],
+        "answer": "He does not like heights."
+      },
+      {
+        "prompt": "What do they eat at twelve?",
+        "options": [
+          "Fish",
+          "Sandwiches",
+          "Pizza"
+        ],
+        "answer": "Sandwiches"
+      },
+      {
+        "prompt": "What is the weather like near the river?",
+        "options": [
+          "Snowy",
+          "Sunny and windy",
+          "Hot and still"
+        ],
+        "answer": "Sunny and windy"
+      },
+      {
+        "prompt": "What is the plan for tomorrow?",
+        "options": [
+          "Go on the London Eye",
+          "Watch a film",
+          "Visit a museum"
+        ],
+        "answer": "Visit a museum"
+      }
+    ],
+    "instruction": "Read the text. Answer the questions.",
+    "text": "Hi Alex,\nI am in London with my mum and my brother. Our hotel is near a train station. In the morning we visit the London Eye. My brother does not like heights, so he waits with Mum. I go up with my aunt. The view is great!\nAt twelve we eat sandwiches in a park. After lunch we walk along the river to Tower Bridge. It is sunny, but the wind is cold. In the evening we want to see a film. Tomorrow we are going to a museum.\nSee you soon,\nJamie"
+  },
+  {
+    "code": "ENR2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Reading",
+    "title": "The fire in London",
+    "level": "A2",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "Where did the fire begin?",
+        "options": [
+          "In a church",
+          "In a bakery",
+          "On a boat"
+        ],
+        "answer": "In a bakery"
+      },
+      {
+        "prompt": "Why did it spread easily?",
+        "options": [
+          "Heavy rain",
+          "Wide roads",
+          "Wooden houses and strong wind"
+        ],
+        "answer": "Wooden houses and strong wind"
+      },
+      {
+        "prompt": "How did some people escape?",
+        "options": [
+          "By plane",
+          "By train",
+          "By boat"
+        ],
+        "answer": "By boat"
+      },
+      {
+        "prompt": "What changed after the fire?",
+        "options": [
+          "People stopped building houses.",
+          "More buildings used brick and stone.",
+          "All streets became rivers."
+        ],
+        "answer": "More buildings used brick and stone."
+      },
+      {
+        "prompt": "Why is there a monument today?",
+        "options": [
+          "To cross the river",
+          "To sell bread",
+          "To remember the fire"
+        ],
+        "answer": "To remember the fire"
+      }
+    ],
+    "instruction": "Read the text. Answer the questions.",
+    "text": "In September 1666, a fire started in a bakery in Pudding Lane in London. Many houses were made of wood and stood very close together. A strong wind helped the fire move from street to street. People tried to carry their things away and some escaped by boat on the River Thames.\nThe fire lasted for several days. It destroyed thousands of homes and many important buildings, including the old St Paul’s Cathedral. After the fire, London had to build new houses. More buildings were made with brick and stone. Today there is a tall monument near the place where the fire began. Visitors can climb it and learn about this part of London’s history."
+  },
+  {
+    "code": "ENW1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Writing",
+    "title": "A postcard from London",
+    "level": "A1",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Write your own text. Use the checklist.",
+    "task": "You are in London. Write a postcard to a friend (40–60 words). Include where you are, two places you visit, the weather and what you like.",
+    "checklist": [
+      "I say where I am.",
+      "I name two places.",
+      "I describe the weather.",
+      "I give an opinion.",
+      "I use a greeting and ending."
+    ],
+    "support": "Hi … / I am in … / Today I visit … / It is … / I like … because …"
+  },
+  {
+    "code": "ENW2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Writing",
+    "title": "An email about school",
+    "level": "A2",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Write your own text. Use the checklist.",
+    "task": "Write an email to an English student (60–80 words). Explain your school day, your favourite lesson, an after-school activity and ask two questions.",
+    "checklist": [
+      "I explain my school day.",
+      "I name a favourite subject and say why.",
+      "I describe an after-school activity.",
+      "I ask two questions."
+    ],
+    "support": "School starts at … / My favourite subject is … / After school I … / What …?"
+  },
+  {
+    "code": "ENS1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Speaking",
+    "title": "At the tourist office",
+    "level": "A1",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Work with a partner. Speak English. Use the prompts.",
+    "task": "Role A: You are a tourist. Ask how to get to the museum, when it opens and the ticket price.\nRole B: You work at the tourist office. Go straight and turn left; the museum opens at 10; a ticket is £5. Swap roles.",
+    "checklist": [
+      "I ask three questions.",
+      "I give directions and information.",
+      "We swap roles."
+    ],
+    "support": "Where is …? / Go straight. / Turn left. / What time …? / How much …?"
+  },
+  {
+    "code": "ENS2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "England",
+    "skill": "Speaking",
+    "title": "Plan a London day",
+    "level": "A2",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Work with a partner. Speak English. Use the prompts.",
+    "task": "Choose two places together: London Eye, Tower Bridge, park or museum. Discuss what to do first, how to travel, where to eat and why you choose each place. Agree on a plan.",
+    "checklist": [
+      "We both make suggestions.",
+      "We give reasons.",
+      "We agree on two places and a time."
+    ],
+    "support": "Let’s … / I prefer … because … / How about …? / First …, then …"
+  },
+  {
+    "code": "WAK1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Watching",
+    "title": "The Welsh flag and dragon",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "What colour is the dragon on the flag?",
+        "options": [
+          "Red",
+          "White",
+          "Blue"
+        ],
+        "answer": "Red"
+      },
+      {
+        "prompt": "What colour is the bottom of the flag?",
+        "options": [
+          "Red",
+          "Black",
+          "Green"
+        ],
+        "answer": "Green"
+      },
+      {
+        "prompt": "What is on the dragon’s back?",
+        "options": [
+          "Wings",
+          "A bag",
+          "A saddle"
+        ],
+        "answer": "Wings"
+      },
+      {
+        "prompt": "What are the castle walls made of?",
+        "options": [
+          "Stone",
+          "Glass",
+          "Paper"
+        ],
+        "answer": "Stone"
+      },
+      {
+        "prompt": "What is the capital of Wales?",
+        "options": [
+          "Cardiff",
+          "London",
+          "Belfast"
+        ],
+        "answer": "Cardiff"
+      },
+      {
+        "prompt": "Look at the castle. What shape is the top of the doorway?",
+        "answer": "Rounded",
+        "options": [
+          "Rounded",
+          "Pointed",
+          "Flat"
+        ]
+      },
+      {
+        "prompt": "What colour is the roofless castle in the drawing?",
+        "answer": "Grey and dark blue",
+        "options": [
+          "Yellow and green",
+          "Pink and red",
+          "Grey and dark blue"
+        ]
+      }
+    ],
+    "instruction": "Watch the video twice. Answer the questions."
+  },
+  {
+    "code": "WAK2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Watching",
+    "title": "A walk in the Welsh hills",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "Where does the walk start?",
+        "options": [
+          "A village",
+          "A city centre",
+          "A beach"
+        ],
+        "answer": "A village"
+      },
+      {
+        "prompt": "What do they carry to find the way?",
+        "options": [
+          "A camera",
+          "A ball",
+          "A map"
+        ],
+        "answer": "A map"
+      },
+      {
+        "prompt": "What colour is the sky?",
+        "options": [
+          "Grey",
+          "Pink",
+          "Orange"
+        ],
+        "answer": "Grey"
+      },
+      {
+        "prompt": "How many sheep do they see?",
+        "options": [
+          "Three",
+          "Five",
+          "Two"
+        ],
+        "answer": "Three"
+      },
+      {
+        "prompt": "What do they do when it rains?",
+        "options": [
+          "Go swimming",
+          "Take off their coats",
+          "Go back"
+        ],
+        "answer": "Go back"
+      },
+      {
+        "prompt": "Look at the bag. What colour is it?",
+        "answer": "Yellow",
+        "options": [
+          "Yellow",
+          "Red",
+          "Purple"
+        ]
+      },
+      {
+        "prompt": "Look at the sheep. What colour are their heads?",
+        "answer": "Dark blue",
+        "options": [
+          "Green",
+          "Dark blue",
+          "Pink"
+        ]
+      }
+    ],
+    "instruction": "Watch the video twice. Answer the questions."
+  },
+  {
+    "code": "WAL1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Listening",
+    "title": "A visit to a castle",
+    "level": "A1",
+    "minutes": 20,
+    "questions": [
+      {
+        "prompt": "Who is speaking to the class?",
+        "options": [
+          "A bus driver",
+          "A shop assistant",
+          "Their teacher"
+        ],
+        "answer": "Their teacher"
+      },
+      {
+        "prompt": "When must students meet at the front gate?",
+        "options": [
+          "9:00",
+          "9:30",
+          "10:30"
+        ],
+        "answer": "9:30"
+      },
+      {
+        "prompt": "When can they buy postcards?",
+        "options": [
+          "During the museum visit",
+          "In the afternoon",
+          "Before meeting the teacher"
+        ],
+        "answer": "In the afternoon"
+      },
+      {
+        "prompt": "How can students recognise Tom?",
+        "options": [
+          "A red jacket and a green bag",
+          "A blue jacket and a yellow badge",
+          "A yellow jacket and a blue badge"
+        ],
+        "answer": "A blue jacket and a yellow badge"
+      },
+      {
+        "prompt": "What will the group do first?",
+        "options": [
+          "Go to the gift shop",
+          "Walk around the walls",
+          "Visit the museum"
+        ],
+        "answer": "Walk around the walls"
+      },
+      {
+        "prompt": "Why should students bring a coat?",
+        "options": [
+          "It is cold and windy.",
+          "They need it for a game.",
+          "They will get wet on a boat."
+        ],
+        "answer": "It is cold and windy."
+      },
+      {
+        "prompt": "Why may it be difficult to see the sea?",
+        "options": [
+          "The castle walls are closed.",
+          "They are visiting at night.",
+          "There are many clouds."
+        ],
+        "answer": "There are many clouds."
+      },
+      {
+        "prompt": "What can the students hold in the museum?",
+        "options": [
+          "A copy of a large key",
+          "The dragon picture",
+          "An old plate"
+        ],
+        "answer": "A copy of a large key"
+      },
+      {
+        "prompt": "What animal is on the Welsh flag?",
+        "options": [
+          "A lion",
+          "A horse",
+          "A dragon"
+        ],
+        "answer": "A dragon"
+      },
+      {
+        "prompt": "Where will they eat if it rains?",
+        "options": [
+          "In the visitor centre",
+          "In the main tower",
+          "On the bus"
+        ],
+        "answer": "In the visitor centre"
+      },
+      {
+        "prompt": "Which thing must groups find after lunch?",
+        "options": [
+          "A wooden door",
+          "A blue jacket",
+          "A glass cup"
+        ],
+        "answer": "A wooden door"
+      },
+      {
+        "prompt": "When does the bus leave?",
+        "options": [
+          "2:30",
+          "3:30",
+          "3:00"
+        ],
+        "answer": "3:00"
+      }
+    ],
+    "instruction": "Read all the questions first. Listen to the whole recording twice. Choose the best answer for each question.",
+    "revision": 2
+  },
+  {
+    "code": "WAL2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Listening",
+    "title": "My life in Cardiff",
+    "level": "A2",
+    "minutes": 20,
+    "questions": [
+      {
+        "prompt": "Where does Dylan live?",
+        "options": [
+          "Swansea",
+          "A small village",
+          "Cardiff"
+        ],
+        "answer": "Cardiff"
+      },
+      {
+        "prompt": "How does he usually get to school in good weather?",
+        "options": [
+          "By car",
+          "By bike",
+          "By bus"
+        ],
+        "answer": "By bike"
+      },
+      {
+        "prompt": "Who helps Dylan with Welsh words?",
+        "options": [
+          "His sister",
+          "His coach",
+          "His dad"
+        ],
+        "answer": "His sister"
+      },
+      {
+        "prompt": "Why does Dylan like Fridays?",
+        "options": [
+          "School starts later.",
+          "He has no lessons.",
+          "He has music and PE."
+        ],
+        "answer": "He has music and PE."
+      },
+      {
+        "prompt": "How does Dylan practise the Welsh song?",
+        "options": [
+          "He asks Oliver to sing it.",
+          "He listens to it at home.",
+          "He plays it on the radio at school."
+        ],
+        "answer": "He listens to it at home."
+      },
+      {
+        "prompt": "What does Oliver usually bring for lunch?",
+        "options": [
+          "Welsh cakes",
+          "Sandwiches",
+          "Hot chocolate"
+        ],
+        "answer": "Sandwiches"
+      },
+      {
+        "prompt": "What does the rugby coach think is most important?",
+        "options": [
+          "Winning every match",
+          "Running very fast",
+          "Working together"
+        ],
+        "answer": "Working together"
+      },
+      {
+        "prompt": "What sport does Megan prefer?",
+        "options": [
+          "Cycling",
+          "Swimming",
+          "Rugby"
+        ],
+        "answer": "Swimming"
+      },
+      {
+        "prompt": "Why is Dylan not playing rugby this weekend?",
+        "options": [
+          "The sports centre is closed.",
+          "He has a music test.",
+          "He is visiting his grandparents."
+        ],
+        "answer": "He is visiting his grandparents."
+      },
+      {
+        "prompt": "What does Grandad want to show Dylan?",
+        "options": [
+          "A place to watch birds",
+          "A new swimming pool",
+          "A big supermarket"
+        ],
+        "answer": "A place to watch birds"
+      },
+      {
+        "prompt": "Why does Dylan want to take pictures of the castle?",
+        "options": [
+          "For a school project",
+          "For the village shop",
+          "For Oliver's birthday"
+        ],
+        "answer": "For a school project"
+      },
+      {
+        "prompt": "What will the family do if it rains all day?",
+        "options": [
+          "Make Welsh cakes",
+          "Play rugby",
+          "Go swimming in the sea"
+        ],
+        "answer": "Make Welsh cakes"
+      }
+    ],
+    "instruction": "Read all the questions first. Listen to the whole recording twice. Choose the best answer for each question.",
+    "revision": 2
+  },
+  {
+    "code": "WAR1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Reading",
+    "title": "A castle for a day",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "When is the trip?",
+        "options": [
+          "Saturday",
+          "Friday",
+          "Monday"
+        ],
+        "answer": "Friday"
+      },
+      {
+        "prompt": "What should you bring to stay dry?",
+        "options": [
+          "A raincoat",
+          "A notebook",
+          "A scarf"
+        ],
+        "answer": "A raincoat"
+      },
+      {
+        "prompt": "Who tells you about castle life?",
+        "options": [
+          "A student",
+          "The guide",
+          "The bus driver"
+        ],
+        "answer": "The guide"
+      },
+      {
+        "prompt": "Where is lunch if it rains?",
+        "options": [
+          "On the wall",
+          "Outside",
+          "Next to the shop"
+        ],
+        "answer": "Next to the shop"
+      },
+      {
+        "prompt": "When do they leave the castle?",
+        "options": [
+          "14:00",
+          "15:00",
+          "12:30"
+        ],
+        "answer": "14:00"
+      }
+    ],
+    "instruction": "Read the text. Answer the questions.",
+    "text": "Castle Day – a school trip\nOur class visits a castle near Cardiff on Friday. The bus leaves school at 9.00. Bring a packed lunch, a bottle of water and a raincoat. We visit the big hall and walk along the stone walls. The guide tells us about life in a castle. At 12.30 we have lunch outside if it is dry. If it rains, we eat in a small room next to the shop. You can buy a souvenir after lunch. The bus leaves the castle at 14.00 and arrives back at school at 15.00. Do not forget your bag!"
+  },
+  {
+    "code": "WAR2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Reading",
+    "title": "Two dragons",
+    "level": "A2",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "What does the king want to build?",
+        "options": [
+          "A tower",
+          "A ship",
+          "A school"
+        ],
+        "answer": "A tower"
+      },
+      {
+        "prompt": "Why is there a problem?",
+        "options": [
+          "The king has no horse.",
+          "The walls fall down.",
+          "The boy is lost."
+        ],
+        "answer": "The walls fall down."
+      },
+      {
+        "prompt": "What do the men find?",
+        "options": [
+          "Two dragons",
+          "Two kings",
+          "A red flag"
+        ],
+        "answer": "Two dragons"
+      },
+      {
+        "prompt": "Which dragon wins?",
+        "options": [
+          "The red dragon",
+          "Neither dragon",
+          "The white dragon"
+        ],
+        "answer": "The red dragon"
+      },
+      {
+        "prompt": "What kind of story is this?",
+        "options": [
+          "A legend",
+          "A true news report",
+          "A weather report"
+        ],
+        "answer": "A legend"
+      }
+    ],
+    "instruction": "Read the text. Answer the questions.",
+    "text": "There is an old Welsh legend about two dragons. A king wants to build a strong tower, but the walls keep falling down. A young boy tells him that something is under the ground. The king’s men dig and find two dragons, one red and one white. The dragons begin to fight. At first the white dragon is stronger, but the red dragon wins in the end.\nPeople tell this story in different ways. The red dragon later becomes a symbol of Wales. Today it appears on the Welsh flag. You can also see dragons in pictures, on souvenirs and at sports events. The story is a legend, not a proven event from history."
+  },
+  {
+    "code": "WAW1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Writing",
+    "title": "Design a dragon",
+    "level": "A1",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Write your own text. Use the checklist.",
+    "task": "Invent a dragon. Write 40–60 words about its name, colour, body, home and special power.",
+    "checklist": [
+      "I give my dragon a name.",
+      "I describe its body and colour.",
+      "I say where it lives.",
+      "I describe its power."
+    ],
+    "support": "Its name is … / It has … / It lives … / It can …"
+  },
+  {
+    "code": "WAW2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Writing",
+    "title": "Visit my castle",
+    "level": "A2",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Write your own text. Use the checklist.",
+    "task": "Write a short advert (60–80 words) for an imaginary Welsh castle. Include opening hours, two things to do, ticket price and a reason to visit.",
+    "checklist": [
+      "I include opening hours and price.",
+      "I describe two activities.",
+      "I give a reason to visit."
+    ],
+    "support": "Visit … / We are open from … to … / You can … / A ticket costs …"
+  },
+  {
+    "code": "WAS1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Speaking",
+    "title": "Describe and draw a dragon",
+    "level": "A1",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Work with a partner. Speak English. Use the prompts.",
+    "task": "Student A: Invent a dragon. Describe its colour, eyes, wings, legs and tail without showing a picture. Student B: Draw the dragon and ask two questions. Compare and swap.",
+    "checklist": [
+      "I describe five features.",
+      "I ask two questions.",
+      "We compare and swap."
+    ],
+    "support": "It has … / What colour …? / How many …?"
+  },
+  {
+    "code": "WAS2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Speaking",
+    "title": "A weekend in Wales",
+    "level": "A2",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Work with a partner. Speak English. Use the prompts.",
+    "task": "Choose two activities for Saturday: visit a castle, play rugby, walk in the hills or go to the beach. Discuss the weather, what to bring and the order of activities.",
+    "checklist": [
+      "We suggest different activities.",
+      "We explain our choices.",
+      "We agree what to bring."
+    ],
+    "support": "I would like to … / We need … / If it rains … / Let’s …"
+  },
+  {
+    "code": "SCK1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Watching",
+    "title": "Looking for Nessie",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "Where is Loch Ness?",
+        "options": [
+          "Wales",
+          "Scotland",
+          "England"
+        ],
+        "answer": "Scotland"
+      },
+      {
+        "prompt": "What is a loch?",
+        "options": [
+          "A mountain",
+          "A lake",
+          "A castle"
+        ],
+        "answer": "A lake"
+      },
+      {
+        "prompt": "What is long in the drawing of Nessie?",
+        "options": [
+          "Its legs",
+          "Its ears",
+          "Its neck"
+        ],
+        "answer": "Its neck"
+      },
+      {
+        "prompt": "What does the visitor carry?",
+        "options": [
+          "A guitar",
+          "A football",
+          "A camera"
+        ],
+        "answer": "A camera"
+      },
+      {
+        "prompt": "Is there reliable proof of a monster?",
+        "options": [
+          "Yes",
+          "No",
+          "The video does not say"
+        ],
+        "answer": "No"
+      },
+      {
+        "prompt": "Look at the boat. What colour is its sail?",
+        "answer": "Yellow",
+        "options": [
+          "Red",
+          "Yellow",
+          "Green"
+        ]
+      },
+      {
+        "prompt": "What colour is the monster in the drawing?",
+        "answer": "Green",
+        "options": [
+          "Green",
+          "Orange",
+          "Blue"
+        ]
+      }
+    ],
+    "instruction": "Watch the video twice. Answer the questions."
+  },
+  {
+    "code": "SCK2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Watching",
+    "title": "The Highland Games",
+    "level": "A2",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "What is a caber made of?",
+        "options": [
+          "Metal",
+          "Wood",
+          "Paper"
+        ],
+        "answer": "Wood"
+      },
+      {
+        "prompt": "What do teams pull?",
+        "options": [
+          "A boat",
+          "A cart",
+          "A rope"
+        ],
+        "answer": "A rope"
+      },
+      {
+        "prompt": "Which instrument can visitors hear?",
+        "options": [
+          "Piano",
+          "Trumpet",
+          "Bagpipes"
+        ],
+        "answer": "Bagpipes"
+      },
+      {
+        "prompt": "What is a kilt?",
+        "options": [
+          "A game",
+          "A food",
+          "Clothing"
+        ],
+        "answer": "Clothing"
+      },
+      {
+        "prompt": "What else can people watch?",
+        "options": [
+          "Dancing",
+          "A film",
+          "A swimming race"
+        ],
+        "answer": "Dancing"
+      },
+      {
+        "prompt": "Look at the medal. What colour is the circle?",
+        "answer": "Gold",
+        "options": [
+          "Blue",
+          "Red",
+          "Gold"
+        ]
+      },
+      {
+        "prompt": "Look at the tug of war drawing. How many people are there?",
+        "answer": "Four",
+        "options": [
+          "Four",
+          "Six",
+          "Three"
+        ]
+      }
+    ],
+    "instruction": "Watch the video twice. Answer the questions."
+  },
+  {
+    "code": "SCL1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Listening",
+    "title": "A boat trip on Loch Ness",
+    "level": "A1",
+    "minutes": 20,
+    "questions": [
+      {
+        "prompt": "What is the guide's name?",
+        "options": [
+          "Jack",
+          "Ben",
+          "Tom"
+        ],
+        "answer": "Jack"
+      },
+      {
+        "prompt": "What does the guide say about Nessie?",
+        "options": [
+          "Everyone sees it on the trip.",
+          "He cannot promise that people will see it.",
+          "It lives near the harbour."
+        ],
+        "answer": "He cannot promise that people will see it."
+      },
+      {
+        "prompt": "How long is the boat trip?",
+        "options": [
+          "Half an hour",
+          "Two hours",
+          "One hour"
+        ],
+        "answer": "One hour"
+      },
+      {
+        "prompt": "When can people stand up to take photos?",
+        "options": [
+          "Only before the trip.",
+          "When the guide says it is safe.",
+          "Whenever the boat is moving."
+        ],
+        "answer": "When the guide says it is safe."
+      },
+      {
+        "prompt": "Why are the inside seats useful today?",
+        "options": [
+          "The outside seats are all broken.",
+          "There are no windows outside.",
+          "It is cold outside."
+        ],
+        "answer": "It is cold outside."
+      },
+      {
+        "prompt": "What are the two people in the small boat doing?",
+        "options": [
+          "Swimming",
+          "Taking food to the castle",
+          "Fishing"
+        ],
+        "answer": "Fishing"
+      },
+      {
+        "prompt": "Why is a quick swim not a good idea?",
+        "options": [
+          "The boat has no drinks.",
+          "There are no fish.",
+          "The water is deep and cold."
+        ],
+        "answer": "The water is deep and cold."
+      },
+      {
+        "prompt": "Where can people see Urquhart Castle?",
+        "options": [
+          "On the left of the boat",
+          "On the right of the boat",
+          "Behind the harbour shop"
+        ],
+        "answer": "On the left of the boat"
+      },
+      {
+        "prompt": "How can visitors go to the castle after the trip?",
+        "options": [
+          "By car",
+          "On this boat",
+          "By plane"
+        ],
+        "answer": "By car"
+      },
+      {
+        "prompt": "What is the dark thing near the boat?",
+        "options": [
+          "A fish",
+          "A piece of wood",
+          "A monster"
+        ],
+        "answer": "A piece of wood"
+      },
+      {
+        "prompt": "What can passengers buy on the boat today?",
+        "options": [
+          "Toy monsters",
+          "Drinks",
+          "Sandwiches"
+        ],
+        "answer": "Drinks"
+      },
+      {
+        "prompt": "What does Jack ask people to do before leaving?",
+        "options": [
+          "Check their seats",
+          "Buy a ticket",
+          "Take another boat trip"
+        ],
+        "answer": "Check their seats"
+      }
+    ],
+    "instruction": "Read all the questions first. Listen to the whole recording twice. Choose the best answer for each question.",
+    "revision": 2
+  },
+  {
+    "code": "SCL2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Listening",
+    "title": "A day at the Games",
+    "level": "A2",
+    "minutes": 20,
+    "questions": [
+      {
+        "prompt": "Who does Isla go to the Games with?",
+        "options": [
+          "Her uncle and cousin",
+          "Her teacher and friends",
+          "Her mum and dad"
+        ],
+        "answer": "Her uncle and cousin"
+      },
+      {
+        "prompt": "Why does Isla want to take pictures?",
+        "options": [
+          "For a music competition",
+          "For her dance teacher",
+          "For a school project"
+        ],
+        "answer": "For a school project"
+      },
+      {
+        "prompt": "When do they arrive?",
+        "options": [
+          "10:00",
+          "11:00",
+          "9:00"
+        ],
+        "answer": "10:00"
+      },
+      {
+        "prompt": "What is Isla's uncle wearing?",
+        "options": [
+          "A green kilt",
+          "Jeans",
+          "A red shirt"
+        ],
+        "answer": "Jeans"
+      },
+      {
+        "prompt": "Why does the fast boy stop running?",
+        "options": [
+          "To get a drink",
+          "To look for his phone",
+          "To help another boy"
+        ],
+        "answer": "To help another boy"
+      },
+      {
+        "prompt": "What do the men throw in the caber toss?",
+        "options": [
+          "A large ball",
+          "A long piece of wood",
+          "A bag of clothes"
+        ],
+        "answer": "A long piece of wood"
+      },
+      {
+        "prompt": "Why does Lucy want to watch the dancing?",
+        "options": [
+          "She is looking for her uncle.",
+          "She wants to buy a kilt.",
+          "She wants to learn the steps."
+        ],
+        "answer": "She wants to learn the steps."
+      },
+      {
+        "prompt": "What does Lucy do during the dancing?",
+        "options": [
+          "She makes a short video.",
+          "She plays the bagpipes.",
+          "She buys a card."
+        ],
+        "answer": "She makes a short video."
+      },
+      {
+        "prompt": "Why does Isla's uncle choose soup?",
+        "options": [
+          "He does not have much money.",
+          "There are no sandwiches.",
+          "He is cold."
+        ],
+        "answer": "He is cold."
+      },
+      {
+        "prompt": "What does Lucy buy instead of cake?",
+        "options": [
+          "A sandwich",
+          "An apple",
+          "Some soup"
+        ],
+        "answer": "An apple"
+      },
+      {
+        "prompt": "Why do they go inside the music tent?",
+        "options": [
+          "It starts to rain.",
+          "The running race starts.",
+          "The car park closes."
+        ],
+        "answer": "It starts to rain."
+      },
+      {
+        "prompt": "What is Isla's favourite part of the day?",
+        "options": [
+          "The dancing",
+          "The music",
+          "The running race"
+        ],
+        "answer": "The music"
+      }
+    ],
+    "instruction": "Read all the questions first. Listen to the whole recording twice. Choose the best answer for each question.",
+    "revision": 2
+  },
+  {
+    "code": "SCR1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Reading",
+    "title": "A Nessie diary",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "Where are they staying?",
+        "options": [
+          "On a boat",
+          "Near Loch Ness",
+          "In London"
+        ],
+        "answer": "Near Loch Ness"
+      },
+      {
+        "prompt": "What does Dad think?",
+        "options": [
+          "Nessie is in the house.",
+          "Nessie is just a story.",
+          "Nessie is a fish."
+        ],
+        "answer": "Nessie is just a story."
+      },
+      {
+        "prompt": "When do they take a boat trip?",
+        "options": [
+          "Wednesday evening",
+          "Monday morning",
+          "Tuesday afternoon"
+        ],
+        "answer": "Tuesday afternoon"
+      },
+      {
+        "prompt": "What is the dark thing?",
+        "options": [
+          "A piece of wood",
+          "A boat",
+          "A monster"
+        ],
+        "answer": "A piece of wood"
+      },
+      {
+        "prompt": "Who gets the toy monster?",
+        "options": [
+          "A friend",
+          "The little sister",
+          "Dad"
+        ],
+        "answer": "The little sister"
+      }
+    ],
+    "instruction": "Read the text. Answer the questions.",
+    "text": "Monday\nWe are staying in a small house near Loch Ness. It is cold but the lake looks beautiful. Dad thinks Nessie is just a story. I want to find out for myself.\nTuesday\nWe take a boat trip in the afternoon. I see something dark in the water and take a photo. When I look again, it is only a piece of wood!\nWednesday\nWe visit a shop and buy a small green monster for my little sister. She loves it. I still have no photo of a real monster, but I have a great holiday."
+  },
+  {
+    "code": "SCR2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Reading",
+    "title": "Edinburgh in one day",
+    "level": "A2",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "Where is the castle?",
+        "options": [
+          "On a high rock",
+          "Under a river",
+          "On an island"
+        ],
+        "answer": "On a high rock"
+      },
+      {
+        "prompt": "What is the Royal Mile?",
+        "options": [
+          "A castle",
+          "A hill",
+          "A street"
+        ],
+        "answer": "A street"
+      },
+      {
+        "prompt": "Where can you learn about city history?",
+        "options": [
+          "A museum",
+          "An airport",
+          "A football pitch"
+        ],
+        "answer": "A museum"
+      },
+      {
+        "prompt": "Why should you wear good shoes?",
+        "options": [
+          "The path can be steep.",
+          "The shops are closed.",
+          "The museum is wet."
+        ],
+        "answer": "The path can be steep."
+      },
+      {
+        "prompt": "What should visitors check before visiting?",
+        "options": [
+          "The colour of the castle",
+          "The price of shoes",
+          "Opening times"
+        ],
+        "answer": "Opening times"
+      }
+    ],
+    "instruction": "Read the text. Answer the questions.",
+    "text": "Edinburgh is the capital of Scotland. There is a famous castle on a high rock in the city centre. From the castle you can walk down a street called the Royal Mile. Along the street there are shops, cafés and old buildings. If you like history, you can learn about life in the city in one of its museums.\nFor a quiet afternoon, visit a park or walk up a hill called Arthur’s Seat. The path can be steep and windy, so wear good shoes. You can see much of Edinburgh from the top. If the weather is bad, choose an indoor activity instead. Remember to check opening times before visiting a museum or the castle."
+  },
+  {
+    "code": "SCW1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Writing",
+    "title": "Missing monster",
+    "level": "A1",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Write your own text. Use the checklist.",
+    "task": "Make a missing-monster notice (40–60 words). Describe the monster, its last known location, what it likes and how to contact you (invent details, do not use real contact details).",
+    "checklist": [
+      "I describe the monster.",
+      "I say where it was last seen.",
+      "I say what it likes.",
+      "I use invented contact details."
+    ],
+    "support": "Missing! / It has … / Last seen … / It likes … / Tell …"
+  },
+  {
+    "code": "SCW2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Writing",
+    "title": "My Scottish holiday",
+    "level": "A2",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Write your own text. Use the checklist.",
+    "task": "Write a short holiday diary (60–80 words) about an imaginary day in Scotland. Include a place, two activities, the weather and your opinion.",
+    "checklist": [
+      "I mention a place and two activities.",
+      "I describe the weather.",
+      "I give an opinion with a reason."
+    ],
+    "support": "Today I … / In the morning … / After lunch … / My favourite part is …"
+  },
+  {
+    "code": "SCS1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Speaking",
+    "title": "Interview a Nessie witness",
+    "level": "A1",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Work with a partner. Speak English. Use the prompts.",
+    "task": "Role A: You are a reporter. Ask when and where the witness saw something, its colour and size. Role B: Invent the answers. Swap roles.",
+    "checklist": [
+      "I ask four questions.",
+      "I answer with details.",
+      "We swap roles."
+    ],
+    "support": "When …? / Where …? / What colour …? / How big …?"
+  },
+  {
+    "code": "SCS2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Speaking",
+    "title": "Choose your Highland event",
+    "level": "A2",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Work with a partner. Speak English. Use the prompts.",
+    "task": "Discuss a running race, dancing and tug of war. Say which event you want to try and why. Ask your partner’s opinion and agree on an event to watch together.",
+    "checklist": [
+      "We both give an opinion and a reason.",
+      "We ask follow-up questions.",
+      "We agree on an event."
+    ],
+    "support": "I prefer … because … / What about you? / Shall we watch …?"
+  },
+  {
+    "code": "IRK1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Ireland",
+    "skill": "Watching",
+    "title": "The Giant’s Causeway",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "Where is the Giant’s Causeway?",
+        "options": [
+          "England",
+          "Northern Ireland",
+          "Wales"
+        ],
+        "answer": "Northern Ireland"
+      },
+      {
+        "prompt": "How many sides do many rocks have?",
+        "options": [
+          "Eight",
+          "Four",
+          "Six"
+        ],
+        "answer": "Six"
+      },
+      {
+        "prompt": "What do the rocks look like?",
+        "options": [
+          "Trees",
+          "Windows",
+          "Steps"
+        ],
+        "answer": "Steps"
+      },
+      {
+        "prompt": "What cooled to form the rocks?",
+        "options": [
+          "Rain",
+          "Lava",
+          "Milk"
+        ],
+        "answer": "Lava"
+      },
+      {
+        "prompt": "Who is Finn McCool in the story?",
+        "options": [
+          "A king",
+          "A sailor",
+          "A giant"
+        ],
+        "answer": "A giant"
+      },
+      {
+        "prompt": "Look at the volcano. What colour is the lava?",
+        "answer": "Red",
+        "options": [
+          "Red",
+          "Blue",
+          "Green"
+        ]
+      },
+      {
+        "prompt": "Look at the giant. What colour is his head?",
+        "answer": "Yellow",
+        "options": [
+          "Blue",
+          "Yellow",
+          "Green"
+        ]
+      }
+    ],
+    "instruction": "Watch the video twice. Answer the questions."
+  },
+  {
+    "code": "IRK2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Ireland",
+    "skill": "Watching",
+    "title": "The island of Ireland",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "How many political parts are shown on the island?",
+        "options": [
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": "Two"
+      },
+      {
+        "prompt": "Which part is in the UK?",
+        "options": [
+          "Northern Ireland",
+          "Both",
+          "The Republic of Ireland"
+        ],
+        "answer": "Northern Ireland"
+      },
+      {
+        "prompt": "What is the capital of Northern Ireland?",
+        "options": [
+          "Dublin",
+          "Belfast",
+          "Cardiff"
+        ],
+        "answer": "Belfast"
+      },
+      {
+        "prompt": "What is the capital of the Republic of Ireland?",
+        "options": [
+          "London",
+          "Belfast",
+          "Dublin"
+        ],
+        "answer": "Dublin"
+      },
+      {
+        "prompt": "How many leaves are on the shamrock in the drawing?",
+        "options": [
+          "Four",
+          "Five",
+          "Three"
+        ],
+        "answer": "Three"
+      },
+      {
+        "prompt": "Look at the map. What colour is the north-east part?",
+        "answer": "Yellow",
+        "options": [
+          "Red",
+          "Yellow",
+          "Blue"
+        ]
+      },
+      {
+        "prompt": "Look at the plant. What colour are its leaves?",
+        "answer": "Green",
+        "options": [
+          "Green",
+          "Purple",
+          "Yellow"
+        ]
+      }
+    ],
+    "instruction": "Watch the video twice. Answer the questions."
+  },
+  {
+    "code": "IRL1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Ireland",
+    "skill": "Listening",
+    "title": "A trip to Belfast",
+    "level": "A1",
+    "minutes": 20,
+    "questions": [
+      {
+        "prompt": "Who is Erin going to Belfast with?",
+        "options": [
+          "Her brother",
+          "Her grandma",
+          "Her class"
+        ],
+        "answer": "Her class"
+      },
+      {
+        "prompt": "Why does Erin bring a notebook?",
+        "options": [
+          "To buy a new one",
+          "To draw on the bus",
+          "To write down information"
+        ],
+        "answer": "To write down information"
+      },
+      {
+        "prompt": "What time does the bus leave?",
+        "options": [
+          "8:30",
+          "9:30",
+          "8:00"
+        ],
+        "answer": "8:30"
+      },
+      {
+        "prompt": "Why do the friends sit in the middle of the bus?",
+        "options": [
+          "The teacher tells them to sit there.",
+          "They cannot see from the front.",
+          "The front seats are full."
+        ],
+        "answer": "The front seats are full."
+      },
+      {
+        "prompt": "What changes as they get closer to Belfast?",
+        "options": [
+          "They see fewer cars.",
+          "They see more shops and buildings.",
+          "They see more fields."
+        ],
+        "answer": "They see more shops and buildings."
+      },
+      {
+        "prompt": "What is the museum mainly about?",
+        "options": [
+          "Ships and their workers",
+          "Clothes and music",
+          "Animals and the sea"
+        ],
+        "answer": "Ships and their workers"
+      },
+      {
+        "prompt": "What does Erin like best in the museum?",
+        "options": [
+          "The model of the Titanic",
+          "The old tools",
+          "The picture of workers"
+        ],
+        "answer": "The model of the Titanic"
+      },
+      {
+        "prompt": "How do the pupils do their worksheet?",
+        "options": [
+          "In pairs",
+          "In groups of five",
+          "Alone"
+        ],
+        "answer": "In pairs"
+      },
+      {
+        "prompt": "What does Erin have for lunch?",
+        "options": [
+          "A cake",
+          "A sandwich",
+          "Soup and bread"
+        ],
+        "answer": "Soup and bread"
+      },
+      {
+        "prompt": "Which postcard does Erin choose?",
+        "options": [
+          "One with the river",
+          "One with a big clock",
+          "One with the museum"
+        ],
+        "answer": "One with a big clock"
+      },
+      {
+        "prompt": "Where do they take a class picture?",
+        "options": [
+          "Inside the café",
+          "Outside Belfast City Hall",
+          "On the bus"
+        ],
+        "answer": "Outside Belfast City Hall"
+      },
+      {
+        "prompt": "What does Erin enjoy most about the trip?",
+        "options": [
+          "Looking at old tools",
+          "Walking around the city",
+          "Eating lunch in the café"
+        ],
+        "answer": "Walking around the city"
+      }
+    ],
+    "instruction": "Read all the questions first. Listen to the whole recording twice. Choose the best answer for each question.",
+    "revision": 2
+  },
+  {
+    "code": "IRL2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Ireland",
+    "skill": "Listening",
+    "title": "Festival plans",
+    "level": "A2",
+    "minutes": 20,
+    "questions": [
+      {
+        "prompt": "Where does Conor live?",
+        "options": [
+          "In a small town in Northern Ireland",
+          "In a village in Wales",
+          "In London"
+        ],
+        "answer": "In a small town in Northern Ireland"
+      },
+      {
+        "prompt": "What happened at last year's festival?",
+        "options": [
+          "It rained for most of the day.",
+          "The cafés were closed.",
+          "The parade was cancelled."
+        ],
+        "answer": "It rained for most of the day."
+      },
+      {
+        "prompt": "Why will Conor miss the parade?",
+        "options": [
+          "He must help his brother.",
+          "He is travelling to another town.",
+          "He has a music lesson."
+        ],
+        "answer": "He has a music lesson."
+      },
+      {
+        "prompt": "Which instrument does Conor play?",
+        "options": [
+          "The drums",
+          "The piano",
+          "The guitar"
+        ],
+        "answer": "The guitar"
+      },
+      {
+        "prompt": "Why does he not want to play at the festival?",
+        "options": [
+          "His guitar is broken.",
+          "He does not like playing in front of many people.",
+          "His teacher will not let him play."
+        ],
+        "answer": "He does not like playing in front of many people."
+      },
+      {
+        "prompt": "Where will the friends meet at twelve?",
+        "options": [
+          "Inside the sports centre",
+          "Outside the library",
+          "Near the park"
+        ],
+        "answer": "Outside the library"
+      },
+      {
+        "prompt": "Why will Conor wear a green hat?",
+        "options": [
+          "So his friends can find him easily.",
+          "So he can win a prize.",
+          "So he can join the parade."
+        ],
+        "answer": "So his friends can find him easily."
+      },
+      {
+        "prompt": "Why is Sophie bringing her own lunch?",
+        "options": [
+          "She does not like sandwiches.",
+          "The food stands are closed.",
+          "She is saving money for a book."
+        ],
+        "answer": "She is saving money for a book."
+      },
+      {
+        "prompt": "What will Sophie do at two o'clock?",
+        "options": [
+          "Play a game at the sports centre",
+          "Listen to the band in the park",
+          "Watch a dance show"
+        ],
+        "answer": "Watch a dance show"
+      },
+      {
+        "prompt": "Who will join Conor for the ball game?",
+        "options": [
+          "His mum",
+          "His little brother",
+          "His music teacher"
+        ],
+        "answer": "His little brother"
+      },
+      {
+        "prompt": "What can they do if the weather is bad?",
+        "options": [
+          "Visit the library for a music lesson",
+          "Play games inside",
+          "Go to the evening concert"
+        ],
+        "answer": "Play games inside"
+      },
+      {
+        "prompt": "Why must Conor leave before the evening music?",
+        "options": [
+          "His mum is making dinner at home.",
+          "He needs to buy a new hat.",
+          "He has another guitar lesson."
+        ],
+        "answer": "His mum is making dinner at home."
+      }
+    ],
+    "instruction": "Read all the questions first. Listen to the whole recording twice. Choose the best answer for each question.",
+    "revision": 2
+  },
+  {
+    "code": "IRR1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Ireland",
+    "skill": "Reading",
+    "title": "Finn and the giant",
+    "level": "A2",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "Why does Finn run home?",
+        "options": [
+          "He loses his shoes.",
+          "The other giant is very big.",
+          "It starts to snow."
+        ],
+        "answer": "The other giant is very big."
+      },
+      {
+        "prompt": "Who has an idea?",
+        "options": [
+          "A fisherman",
+          "His wife",
+          "His brother"
+        ],
+        "answer": "His wife"
+      },
+      {
+        "prompt": "What does Finn pretend to be?",
+        "options": [
+          "A sailor",
+          "A baby",
+          "A king"
+        ],
+        "answer": "A baby"
+      },
+      {
+        "prompt": "Why is the Scottish giant afraid?",
+        "options": [
+          "He sees a dragon.",
+          "He cannot swim.",
+          "He thinks the father is huge."
+        ],
+        "answer": "He thinks the father is huge."
+      },
+      {
+        "prompt": "What is the real origin of the rocks?",
+        "options": [
+          "Volcanic activity",
+          "A giant’s hammer",
+          "A shipwreck"
+        ],
+        "answer": "Volcanic activity"
+      }
+    ],
+    "instruction": "Read the text. Answer the questions.",
+    "text": "In an Irish legend, a giant called Finn McCool hears about a giant across the sea in Scotland. Finn builds a path of stones across the water. But when he sees how big the other giant is, he runs home. His wife has an idea. She dresses Finn like a baby and puts him in a bed.\nThe Scottish giant comes to the house. When he sees the enormous baby, he thinks its father must be much bigger. He becomes afraid and runs back to Scotland. In the story he breaks the stone path as he runs. People use this legend to explain the Giant’s Causeway, but the real rocks formed through volcanic activity."
+  },
+  {
+    "code": "IRR2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Ireland",
+    "skill": "Reading",
+    "title": "A festival invitation",
+    "level": "A1",
+    "minutes": 10,
+    "questions": [
+      {
+        "prompt": "Where is the event?",
+        "options": [
+          "Sports centre",
+          "School hall",
+          "Town park"
+        ],
+        "answer": "School hall"
+      },
+      {
+        "prompt": "What starts at two?",
+        "options": [
+          "Music",
+          "Dancing",
+          "A quiz"
+        ],
+        "answer": "Dancing"
+      },
+      {
+        "prompt": "Do you need special shoes?",
+        "options": [
+          "Yes",
+          "Only green shoes",
+          "No"
+        ],
+        "answer": "No"
+      },
+      {
+        "prompt": "How much is entry?",
+        "options": [
+          "£3",
+          "Free",
+          "£5"
+        ],
+        "answer": "Free"
+      },
+      {
+        "prompt": "When must you tell your teacher?",
+        "options": [
+          "After the event",
+          "By Wednesday",
+          "On Friday"
+        ],
+        "answer": "By Wednesday"
+      }
+    ],
+    "instruction": "Read the text. Answer the questions.",
+    "text": "Come to our school’s Irish culture afternoon!\nDate: Friday 19 March (fictional event)\nTime: 13.00–16.00\nPlace: school hall\nAt one o’clock, the music group plays traditional tunes. At two, you can try Irish dancing. You do not need special shoes. At three, there is a short quiz about Ireland and Northern Ireland. You can buy juice and small cakes at the food table. Entry is free, but please tell your teacher by Wednesday if you want to come. Bring a friend and wear something green if you like. Everyone is welcome!"
+  },
+  {
+    "code": "IRW1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Ireland",
+    "skill": "Writing",
+    "title": "An invitation to a festival",
+    "level": "A1",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Write your own text. Use the checklist.",
+    "task": "Write an invitation (40–60 words) to an imaginary Irish culture festival. Give the date, time, place, two activities and what to bring.",
+    "checklist": [
+      "I give the date, time and place.",
+      "I include two activities.",
+      "I say what to bring."
+    ],
+    "support": "Come to … / It starts at … / You can … / Please bring …"
+  },
+  {
+    "code": "IRW2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Ireland",
+    "skill": "Writing",
+    "title": "My day in Belfast",
+    "level": "A2",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Write your own text. Use the checklist.",
+    "task": "Write a message to a friend (60–80 words). Describe an imaginary visit to Belfast, transport, two activities, food and what you want to do next.",
+    "checklist": [
+      "I explain how I travel.",
+      "I describe two activities and food.",
+      "I say what I want to do next."
+    ],
+    "support": "I travel by … / First … / Then … / I eat … / Tomorrow …"
+  },
+  {
+    "code": "IRS1",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Ireland",
+    "skill": "Speaking",
+    "title": "At the festival",
+    "level": "A1",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Work with a partner. Speak English. Use the prompts.",
+    "task": "Role A: Ask when the dancing starts, where the food table is and how much juice costs. Role B: Dancing starts at two, food is near the door, juice is £1. Swap roles.",
+    "checklist": [
+      "I ask three questions.",
+      "I give three answers.",
+      "We swap roles."
+    ],
+    "support": "What time …? / Where …? / How much …?"
+  },
+  {
+    "code": "IRS2",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Ireland",
+    "skill": "Speaking",
+    "title": "Tell a giant story",
+    "level": "A2",
+    "minutes": 15,
+    "questions": [],
+    "instruction": "Work with a partner. Speak English. Use the prompts.",
+    "task": "Together invent a short story about a giant. Decide where it lives, what problem it has, who helps it and how the story ends. Take turns telling the story.",
+    "checklist": [
+      "We agree on a place and problem.",
+      "We describe a helper and an ending.",
+      "We both speak."
+    ],
+    "support": "Once there is … / One day … / But … / In the end …"
+  }
+]

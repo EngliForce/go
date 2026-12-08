@@ -2935,5 +2935,344 @@
       "We both speak."
     ],
     "support": "Once there is … / One day … / But … / In the end …"
+  },
+  {
+    "code": "MH63WQ",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Wales",
+    "skill": "Watching",
+    "title": "The History of Wales",
+    "level": "A2",
+    "minutes": 20,
+    "instruction": "Watch the video and answer the questions. Read the questions before the video starts. You will watch the video twice.",
+    "questions": [
+      {
+        "type": "mc",
+        "prompt": "What kind of houses did the Celts live in?",
+        "options": [
+          "Tall wooden houses.",
+          "Round houses.",
+          "Large stone castles."
+        ],
+        "answer": "Round houses."
+      },
+      {
+        "type": "multi",
+        "prompt": "Which two animals did the Celts keep?",
+        "options": [
+          "Sheep",
+          "Horses",
+          "Pigs",
+          "Cows"
+        ],
+        "answer": [
+          "Sheep",
+          "Cows"
+        ]
+      },
+      {
+        "type": "mc",
+        "prompt": "Why were stories important to the Celts?",
+        "options": [
+          "They helped them learn new languages.",
+          "They taught them how to build houses.",
+          "They helped them remember who they were."
+        ],
+        "answer": "They helped them remember who they were."
+      },
+      {
+        "type": "mc",
+        "prompt": "Why did the Romans come to Wales?",
+        "options": [
+          "They wanted to control the land.",
+          "They wanted to learn about Celtic traditions.",
+          "They wanted to find new places to farm."
+        ],
+        "answer": "They wanted to control the land."
+      },
+      {
+        "type": "tf",
+        "prompt": "The Celts stopped speaking their own language when the Romans came.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": "False"
+      },
+      {
+        "type": "order",
+        "prompt": "Put these events in the correct order.",
+        "options": [
+          "The Roman soldiers went home.",
+          "The Celts fought the Romans.",
+          "The Romans brought new ideas."
+        ],
+        "answer": [
+          "The Celts fought the Romans.",
+          "The Romans brought new ideas.",
+          "The Roman soldiers went home."
+        ]
+      },
+      {
+        "type": "mc",
+        "prompt": "Where did the Welsh language come from?",
+        "options": [
+          "The English language.",
+          "The old Celtic language.",
+          "The language of the Romans."
+        ],
+        "answer": "The old Celtic language."
+      },
+      {
+        "type": "mc",
+        "prompt": "What did the red dragon stand for?",
+        "options": [
+          "Peace and friendship.",
+          "Wealth and power.",
+          "Strength and courage."
+        ],
+        "answer": "Strength and courage."
+      },
+      {
+        "type": "mc",
+        "prompt": "How did castles help Welsh kings?",
+        "options": [
+          "They helped them protect their land.",
+          "They helped them trade with other countries.",
+          "They gave farmers a place to keep animals."
+        ],
+        "answer": "They helped them protect their land."
+      },
+      {
+        "type": "mc",
+        "prompt": "Why did the famous Welsh prince fight?",
+        "options": [
+          "He wanted to become king of England.",
+          "He wanted to keep Wales free.",
+          "He wanted to build more castles."
+        ],
+        "answer": "He wanted to keep Wales free."
+      },
+      {
+        "type": "open",
+        "prompt": "Where did families tell old stories to their children?",
+        "accepted": [
+          "By the fire",
+          "By a fire",
+          "Around the fire",
+          "Near the fire",
+          "At the fire",
+          "By the fireplace"
+        ]
+      },
+      {
+        "type": "tf",
+        "prompt": "English became more common in Wales when English laws were used.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": "True"
+      },
+      {
+        "type": "mc",
+        "prompt": "Where did people continue to speak Welsh?",
+        "options": [
+          "Only in old castles.",
+          "Only in small villages.",
+          "In schools and homes."
+        ],
+        "answer": "In schools and homes."
+      },
+      {
+        "type": "open",
+        "prompt": "Where can you read Welsh words in Wales today?",
+        "accepted": [
+          "On signs",
+          "Signs",
+          "On road signs",
+          "On street signs"
+        ]
+      },
+      {
+        "type": "mc",
+        "prompt": "What is the main message of the video?",
+        "options": [
+          "Welsh people kept their language and culture alive, even during difficult times.",
+          "Wales became an important country because of its castles.",
+          "The Romans were the most important people in Welsh history."
+        ],
+        "answer": "Welsh people kept their language and culture alive, even during difficult times."
+      }
+    ]
+  },
+  {
+    "code": "QNESX7",
+    "year": "MAVO 1",
+    "mission": 3,
+    "missionTitle": "The UK",
+    "topic": "Scotland",
+    "skill": "Watching",
+    "title": "The History of Scotland",
+    "level": "A2",
+    "minutes": 25,
+    "instruction": "Watch the video and answer the questions. Read the questions before the video starts. You will watch the video twice.",
+    "questions": [
+      {
+        "type": "mc",
+        "prompt": "How did the first people in Scotland get their food?",
+        "options": [
+          "They bought food from other tribes.",
+          "They hunted, fished and grew food.",
+          "They brought food from Ireland."
+        ],
+        "answer": "They hunted, fished and grew food."
+      },
+      {
+        "type": "open",
+        "prompt": "What colour did the Picts paint their bodies?",
+        "accepted": [
+          "Blue"
+        ]
+      },
+      {
+        "type": "mc",
+        "prompt": "Where did the Gaels come from?",
+        "options": [
+          "England.",
+          "France.",
+          "Ireland."
+        ],
+        "answer": "Ireland."
+      },
+      {
+        "type": "tf",
+        "prompt": "The Romans were able to control all of Scotland.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": "False"
+      },
+      {
+        "type": "mc",
+        "prompt": "Why did William Wallace fight against the English?",
+        "options": [
+          "He wanted Scotland to be free.",
+          "He wanted to become king of Scotland.",
+          "He wanted Scotland and England to become one country."
+        ],
+        "answer": "He wanted Scotland to be free."
+      },
+      {
+        "type": "mc",
+        "prompt": "Why were castles important in the Middle Ages?",
+        "options": [
+          "They were important places for trade.",
+          "They protected people during wars.",
+          "They were places where people made weapons and machines."
+        ],
+        "answer": "They protected people during wars."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these events in the correct order.",
+        "options": [
+          "Scotland and England joined together.",
+          "The Romans left.",
+          "Robert the Bruce became king."
+        ],
+        "answer": [
+          "The Romans left.",
+          "Robert the Bruce became king.",
+          "Scotland and England joined together."
+        ]
+      },
+      {
+        "type": "tf",
+        "prompt": "Some Scottish people were afraid of losing their culture when Scotland and England joined together.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": "True"
+      },
+      {
+        "type": "mc",
+        "prompt": "Why did many people move from the countryside to the cities during the Industrial Revolution?",
+        "options": [
+          "They wanted to go to school.",
+          "They wanted to live closer to the sea.",
+          "They wanted to find work."
+        ],
+        "answer": "They wanted to find work."
+      },
+      {
+        "type": "multi",
+        "prompt": "Which two things did Scottish people take with them when they moved to other countries?",
+        "options": [
+          "Their music.",
+          "Their machines.",
+          "Their flags.",
+          "Their food."
+        ],
+        "answer": [
+          "Their music.",
+          "Their food."
+        ]
+      },
+      {
+        "type": "open",
+        "prompt": "What did Alexander Graham Bell help invent?",
+        "accepted": [
+          "The telephone",
+          "Telephone",
+          "Phone",
+          "The phone"
+        ]
+      },
+      {
+        "type": "mc",
+        "prompt": "Why do Scottish people celebrate Burns Night?",
+        "options": [
+          "To remember a famous Scottish poet.",
+          "To celebrate a famous Scottish battle.",
+          "To remember a Scottish inventor."
+        ],
+        "answer": "To remember a famous Scottish poet."
+      },
+      {
+        "type": "mc",
+        "prompt": "What does the Scottish flag look like?",
+        "options": [
+          "A blue cross on a white background.",
+          "A white cross on a red background.",
+          "A white cross on a blue background."
+        ],
+        "answer": "A white cross on a blue background."
+      },
+      {
+        "type": "mc",
+        "prompt": "Where do Scottish leaders make important decisions?",
+        "options": [
+          "In Edinburgh Castle.",
+          "In the Scottish Parliament.",
+          "At Scottish festivals."
+        ],
+        "answer": "In the Scottish Parliament."
+      },
+      {
+        "type": "mc",
+        "prompt": "Which sentence best describes the main message of the video?",
+        "options": [
+          "Scotland has changed over time, but its people are still proud of their culture and history.",
+          "Scotland became important mainly because of its inventions and factories.",
+          "Scotland’s history is mainly a story about wars and famous kings."
+        ],
+        "answer": "Scotland has changed over time, but its people are still proud of their culture and history."
+      }
+    ]
   }
 ]

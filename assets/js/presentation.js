@@ -1,4 +1,23 @@
 'use strict';
+// Classroom review codes are a UI gate, not security: the registry is public.
+// For six-character mission codes, this permutation is one-to-one.
+function classroomReviewCode(activityCode,kind='answers'){
+  const alphabet='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',raw=String(activityCode||'').trim().toUpperCase();
+  let n=0;
+  if(raw.length===6&&[...raw].every(c=>alphabet.includes(c))){
+    for(const c of raw)n=n*32+alphabet.indexOf(c);
+  }else{
+    for(const c of raw)n=(Math.imul(n,31)+c.charCodeAt(0))&0x3fffffff;
+  }
+  n=(n^(n>>>15))&0x3fffffff;
+  n=(Math.imul(n,0x165667b1)+0x19a53f71)&0x3fffffff;
+  n=(n^(n>>>13))&0x3fffffff;
+  n=(Math.imul(n,0x27d4eb2d)+0x13b28fc1)&0x3fffffff;
+  n=(n^(n>>>16))&0x3fffffff;
+  let code='';for(let i=0;i<6;i++){code=alphabet[n&31]+code;n>>>=5}
+  return (kind==='score'?'S-':'A-')+code;
+}
+function reviewCodeNorm(value){return String(value||'').toUpperCase().replace(/[^A-Z0-9]/g,'')}
 const teacherWindows=new Set();
 window.closeTeacherWindows=()=>{for(const w of teacherWindows)try{w.close()}catch{}teacherWindows.clear()};
 window.addEventListener('pagehide',window.closeTeacherWindows);
@@ -7,3 +26,18 @@ function projectCode(a,board){const p=projectionWindow(a.title,'MISSION CODE');i
 function appendMedia(parent,a,t,doc=document){const node=(tag,text)=>{const n=doc.createElement(tag);if(text)n.textContent=text;return n};let media=t.media;if(!media&&a.title==='The History of England')media='https://www.youtube.com/watch?v=i1wPJ8q8cEk';if(!media){parent.append(node('p','Geen media gekoppeld aan deze opdracht.'));return}const yt=youtubeEmbed(media,t.start,t.end),link=safeLink(media);if(!link){parent.append(node('p','Ongeldig mediapad.'));return}if(yt){const frame=node('iframe');frame.src=yt;frame.title=a.title;frame.className='youtube-player';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';parent.append(frame)}else if(!/^https?:\/\//i.test(media)||/\.(mp3|mp4|ogg|webm|wav|m4a)(?:[?#]|$)/i.test(media)){const m=node(a.skill==='Watching'?'video':'audio');m.src=link;m.controls=true;m.preload='metadata';m.addEventListener('error',()=>parent.append(node('p','Fragment kan niet worden geladen. Gebruik de link hieronder.')));parent.append(m)}const aLink=node('a',yt?'Open in YouTube ↗':'Open origineel fragment ↗');aLink.href=yt?'https://www.youtube.com/watch?v='+new URL(yt).pathname.split('/').pop():link;aLink.target='_blank';aLink.rel='noopener noreferrer';parent.append(aLink);if(yt)parent.append(node('p','Werkt de speler niet? Gebruik de YouTube-link. Insluiten kan door de maker of het schoolnetwerk worden geblokkeerd.'))}
 function projectMedia(a,t){const p=projectionWindow(a.title,'CLASSROOM MEDIA');if(p)appendMedia(p.main,a,t,p.d)}
 function projectAnswers(a,t){const p=projectionWindow(a.title,'ANSWER KEY');if(!p)return;const {d,main,node,btn,w}=p;const questions=a.questions||[];if(!questions.length){const panel=node('div',null,'panel');panel.append(node('h2','Example / feedback'),node('div',t.model||'Use the checklist to give feedback.','answer'));for(const x of a.checklist||[])panel.append(node('p',x));main.append(panel);return}let i=0,show=false,all=false;const content=node('div');main.append(content);const footer=node('footer');const prev=btn('← Vorige',()=>{i=Math.max(0,i-1);show=false;render()}),next=btn('Volgende →',()=>{i=Math.min(questions.length-1,i+1);show=false;render()}),reveal=btn('Toon antwoord',()=>{show=!show;render()}),mode=btn('Alle antwoorden',()=>{all=!all;render()}),count=node('strong');footer.append(prev,count,next,reveal,mode);d.body.append(footer);function panel(q,j,visible){const card=node('section',null,'panel');card.append(node('small','QUESTION '+(j+1)+' / '+questions.length),node('h2',q.prompt));if(q.options&&qType(q)!=='order'){q.options.forEach((v,k)=>{const correct=Array.isArray(q.answer)?q.answer.includes(v):q.answer===v;card.append(node('div',String.fromCharCode(65+k)+'. '+v,'option'+(visible?(correct?' right':' wrong'):'')))})}if(visible){const answer=qType(q)==='open'?q.accepted[0]:qKey(q);card.append(node('p',answer,'answer'));if(qType(q)==='open'&&q.accepted.length>1)card.append(node('small','Also accepted: '+q.accepted.slice(1).join(' / ')));if(t.timestamps?.[j])card.append(node('p',t.timestamps[j]))}else if(qType(q)==='order'){q.options.forEach(v=>card.append(node('div',v,'option')))}return card}function render(){content.replaceChildren();if(all)questions.forEach((q,j)=>content.append(panel(q,j,true)));else content.append(panel(questions[i],i,show));count.textContent=all?questions.length+' antwoorden':`${i+1} / ${questions.length}`;prev.disabled=all||i===0;next.disabled=all||i===questions.length-1;reveal.disabled=all;reveal.textContent=show?'Verberg antwoord':'Toon antwoord';mode.textContent=all?'Eén vraag tegelijk':'Alle antwoorden'}d.addEventListener('keydown',e=>{if(e.target.tagName==='BUTTON')return;if(!all&&e.key==='ArrowRight'){next.click();e.preventDefault()}else if(!all&&e.key==='ArrowLeft'){prev.click();e.preventDefault()}else if(!all&&e.code==='Space'){reveal.click();e.preventDefault()}});render()}
+
+function projectReviewCode(a,kind='answers'){
+  if(!a.questions?.length)return;
+  const scoreOnly=kind==='score';
+  const p=projectionWindow(a.title,scoreOnly?'RELEASE SCORE':'RELEASE ANSWERS');if(!p)return;
+  const {main,node,btn}=p;main.className='center';
+  main.append(node('h2',scoreOnly?'Unlock your score':'Unlock your answers'),
+    node('p','Enter this review code on your Chromebook.'),
+    node('div',classroomReviewCode(a.code,kind),'code'),
+    node('p',scoreOnly?'You can see your score, but not the correct answers yet.':'You can now review your answers and see the correct answers.'));
+  if(scoreOnly)main.append(btn('Release answers',()=>{
+    main.replaceChildren(node('h1',a.title),node('h2','Unlock your answers'),node('p','Enter this review code on your Chromebook.'),node('div',classroomReviewCode(a.code,'answers'),'code'),node('p','You can now review your answers and see the correct answers.'));
+    const header=p.d.querySelector('header small');if(header)header.textContent='RELEASE ANSWERS';
+  }));
+}
